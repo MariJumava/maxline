@@ -1,0 +1,247 @@
+.registartionPage {
+  background-color: #52098b;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  font-family: "MTS Sans", "Segoe UI", sans-serif;
+  --aside-width: 580px;
+}
+
+.registartionPage__container {
+  position: relative;
+  max-width: 1920px;
+  margin: 0 auto;
+  height: 100%;
+  width: 100%;
+}
+
+.registartionPage__registrAside {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: var(--aside-width);
+  padding: 0 100px;
+  background-color: #000000b2;
+  backdrop-filter: blur(4px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 4;
+  font-family: "Roboto", "Segoe UI", sans-serif;
+}
+
+.registartionPage__registrAside::before {
+  content: "";
+  position: absolute;
+  left: -110px;
+  top: 0;
+  width: 130px;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(16, 4, 49, 0) 0%, rgba(16, 4, 49, 0.82) 78%, rgba(16, 4, 49, 1) 100%);
+  filter: blur(6px);
+  pointer-events: none;
+}
+
+.registartionPage__bgWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+  filter: opacity(38%);
+}
+
+.registartionPage__logo {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  padding-top: 80px;
+}
+
+.registartionPage__blueGold,
+.registartionPage__gold,
+.registartionPage__sphere,
+.registartionPage__zeus {
+  position: absolute;
+  z-index: 2;
+}
+
+.registartionPage__blueGold {
+  top: 32px;
+  right: 280px;
+  width: 20.2%;
+}
+
+.registartionPage__gold {
+  bottom: 0;
+  left: 46%;
+  width: 23.83%;
+}
+
+.registartionPage__zeus {
+  bottom: 0;
+  left: 43px;
+  z-index: 2;
+}
+
+.registartionPage__freespins {
+  position: absolute;
+  top: 65%;
+  left: 25%;
+  right: var(--aside-width);
+  display: flex;
+  justify-content: center;
+  transform: translateY(-50%);
+  z-index: 3;
+}
+
+.registartionPage__sphere {
+  left: 0;
+  bottom: 0;
+}
+
+.registartionPage__blueBlur {
+  background-color: #714affc7;
+  filter: blur(101px);
+  width: 835px;
+  height: 1668px;
+  position: absolute;
+  top: -135%;
+  right: 62px;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.registartionPage__purpleBlur {
+  background-color: #ab4affc7;
+  width: 835px;
+  min-height: 80%;
+  filter: blur(101px);
+  border-radius: 50%;
+  position: absolute;
+  left: 12px;
+  z-index: 1;
+}
+
+@media only screen and (max-width: 1800px) {
+  .registartionPage__registrAside {
+    width: 380px;
+    padding: 0 50px;
+  }
+
+  .registartionPage__freespins {
+    top: 73%;
+  }
+
+  .registartionPage__zeus {
+    width: 550px;
+  }
+
+  .registartionPage__logo {
+    justify-content: flex-start;
+    padding-left: 24vw;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .registartionPage {
+    overflow: hidden;
+    height: auto;
+    min-height: 100vh;
+    --aside-width: 100vw;
+  }
+
+  .registartionPage__bgWrapper {
+    object-fit: cover;
+  }
+
+  .registartionPage__container {
+    min-height: 100vh;
+    padding-bottom: 426px;
+  }
+
+  .registartionPage__registrAside {
+    border-radius: 24px 24px 0 0;
+    top: auto;
+    bottom: 0;
+    position: absolute;
+    width: 100vw;
+    height: 426px;
+    background-color: #0f0219;
+    padding: 18px 20px;
+  }
+
+  .registartionPage__registrAside::before {
+    display: none;
+  }
+
+  .registartionPage__gold,
+  .registartionPage__blueBlur,
+  .registartionPage__purpleBlur {
+    display: none;
+  }
+
+  .registartionPage__blueGold {
+    top: 65%;
+    right: 0;
+    width: 170px;
+    z-index: 5;
+  }
+
+  .registartionPage__logo {
+    padding-top: 24px;
+    padding-left: 0;
+    justify-content: center;
+  }
+
+  .registartionPage__logo img {
+    width: 176px;
+  }
+
+  .registartionPage__sphere {
+    top: 35%;
+    width: 200px;
+    left: auto;
+  }
+
+  .registartionPage__freespins {
+    top: 90px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+
+  .registartionPage__zeus {
+    bottom: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-height: 888px) {
+  .registartionPage__zeus {
+    bottom: 15%;
+  }
+}
+
+@media (max-height: 740px) {
+  .registartionPage__zeus {
+    display: none;
+  }
+
+  .registartionPage__logo {
+    padding-top: 10px;
+  }
+
+  .registartionPage__freespins {
+    top: 12%;
+  }
+
+  .registartionPage__blueGold {
+    top: 32%;
+  }
+}

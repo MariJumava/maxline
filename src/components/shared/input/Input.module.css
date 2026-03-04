@@ -1,0 +1,62 @@
+.formInputPass {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.formInputPassLabel {
+  font-size: 10px;
+  font-weight: 500;
+  color: #c6cce0;
+}
+
+.formInputPassField {
+  position: relative;
+  padding: 0 30px 0 8px;
+  height: 26px;
+  border-radius: 4px;
+  background-color: #f1f3f6;
+  border: 1px solid #e8eaf0;
+  display: flex;
+  align-items: center;
+  transition: border-color 0.2s ease;
+}
+
+.formInputPassInput {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  width: 100%;
+  font-size: 12px;
+  font-weight: 400;
+  color: #20273a;
+}
+
+.formInputPassInput::placeholder {
+  color: #777b8b;
+}
+
+.inputAdornment {
+  position: absolute;
+  top: 50%;
+  right: 2px;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.focused {
+  border-color: #5ab828;
+}
+
+.error {
+  border-color: #f91717;
+}
+
+.formInputPassError {
+  font-size: 10px;
+  color: #f91717;
+  font-weight: 400;
+}

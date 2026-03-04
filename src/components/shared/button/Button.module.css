@@ -1,0 +1,25 @@
+.submit {
+  width: 100%;
+  height: 26px;
+  padding: 0 10px;
+  background: linear-gradient(180deg, #67cb35 0%, #56b72e 100%);
+  border: none;
+  border-radius: 3px;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  cursor: pointer;
+  transition: filter 0.2s, transform 0.1s;
+  margin-top: 2px;
+}
+
+.submit:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.submit:active {
+  transform: translateY(0);
+}

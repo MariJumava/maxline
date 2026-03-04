@@ -1,0 +1,50 @@
+@font-face {
+  font-family: "MTS Sans";
+  src: url("../assets/fonts/MTSSans-Medium.eot");
+  src: local("MTS Sans Medium"), local("MTSSans-Medium"),
+    url("../assets/fonts/MTSSans-Medium.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/MTSSans-Medium.woff2") format("woff2"),
+    url("../assets/fonts/MTSSans-Medium.woff") format("woff"),
+    url("../assets/fonts/MTSSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MTS Sans";
+  src: url("../assets/fonts/MTSSans-Bold.eot");
+  src: local("MTS Sans Bold"), local("MTSSans-Bold"),
+    url("../assets/fonts/MTSSans-Bold.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/MTSSans-Bold.woff2") format("woff2"),
+    url("../assets/fonts/MTSSans-Bold.woff") format("woff"),
+    url("../assets/fonts/MTSSans-Bold.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MTS Sans";
+  src: url("../assets/fonts/MTSSans-Regular.eot");
+  src: local("MTS Sans Regular"), local("MTSSans-Regular"),
+    url("../assets/fonts/MTSSans-Regular.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/MTSSans-Regular.woff2") format("woff2"),
+    url("../assets/fonts/MTSSans-Regular.woff") format("woff"),
+    url("../assets/fonts/MTSSans-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("../assets/fonts/Roboto-Regular.eot");
+  src: local("Roboto"), local("Roboto-Regular"),
+    url("../assets/fonts/Roboto-Regular.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/Roboto-Regular.woff2") format("woff2"),
+    url("../assets/fonts/Roboto-Regular.woff") format("woff"),
+    url("../assets/fonts/Roboto-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}

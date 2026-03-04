@@ -1,0 +1,151 @@
+@keyframes pulse {
+  0% {
+    transform: translateY(-60px) scale(1);
+  }
+  50% {
+    transform: translateY(-60px) scale(1.1);
+  }
+  100% {
+    transform: translateY(-60px) scale(1);
+  }
+}
+
+.freespinsBlock {
+  position: relative;
+  width: clamp(500px, 46vw, 760px);
+  min-height: clamp(320px, 34vw, 500px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  font-family: "MTS Sans", "Segoe UI", sans-serif;
+}
+
+.freespinsBlock__bg {
+  position: absolute;
+  top: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  min-width: 645px;
+  z-index: 1;
+}
+
+.freespinsBlock__spinsCount {
+  position: absolute;
+  top: 20%;
+  left: 0;
+  right: 0;
+  margin: 0;
+  text-align: center;
+  font-size: 297px;
+  font-weight: 900;
+  line-height: 214px;
+  text-shadow: 0 25px 1px #000;
+  color: #DEE6FF;
+  transform: translateY(-40px);
+  animation: pulse 1.2s ease-in-out infinite;
+  -webkit-text-stroke: 7px #000;
+  z-index: 3;
+}
+
+.freespinsBlock__spinsText {
+  position: absolute;
+  top: 65%;
+  left: 0;
+  right: 0;
+  margin: 0;
+  text-align: center;
+  color: #00bdfd;
+  font-size: 77.49px;
+  font-weight: 900;
+  line-height: 55.97px;
+  text-transform: uppercase;
+  z-index: 3;
+}
+
+.freespinsBlock__spinsForRegistr {
+  position: absolute;
+  top: 87%;
+  left: 0;
+  right: 0;
+  margin: 0;
+  text-align: center;
+  font-size: 48.19px;
+  font-weight: 800;
+  line-height: 34.8px;
+  color: #FFFFFF;
+  text-shadow: 0 7px 1px #000;
+  -webkit-text-stroke: 1.5px #000;
+  text-transform: uppercase;
+  z-index: 3;
+}
+
+.freespinsBlock__fireLeft,
+.freespinsBlock__fireRight {
+  position: absolute;
+  top: -14%;
+  left: -16%;
+  width: 132%;
+  height: auto;
+  z-index: 2;
+}
+
+.freespinsBlock__fireRight {
+  transform: scaleX(-1);
+}
+
+@media (max-width: 1024px) {
+  .freespinsBlock {
+    width: min(94vw, 460px);
+    min-height: 280px;
+  }
+
+  .freespinsBlock__bg {
+    top: 2%;
+    width: 100%;
+  }
+
+  .freespinsBlock__spinsCount {
+    top: 16%;
+    font-size: clamp(124px, 30vw, 168px);
+    line-height: 0.8;
+    text-shadow: 0 13px 1px #000;
+  }
+
+  .freespinsBlock__spinsText {
+    top: 52%;
+    font-size: clamp(50px, 10vw, 64px);
+    line-height: 0.85;
+  }
+
+  .freespinsBlock__spinsForRegistr {
+    top: 73%;
+    font-size: clamp(34px, 8.2vw, 56px);
+    line-height: 0.95;
+    text-shadow: 0 4px 1px #000;
+  }
+
+  .freespinsBlock__fireLeft,
+  .freespinsBlock__fireRight {
+    top: -17%;
+    left: -14%;
+    width: 127%;
+  }
+
+  .freespinsBlock__fireRight {
+    transform: scaleX(-1);
+  }
+
+  @keyframes pulse {
+    0% {
+      transform: translateY(-15px) scale(1);
+    }
+    50% {
+      transform: translateY(-15px) scale(1.1);
+    }
+    100% {
+      transform: translateY(-15px) scale(1);
+    }
+  }
+}

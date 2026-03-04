@@ -1,0 +1,56 @@
+.formCheckbox {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.formCheckboxLabel {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  cursor: pointer;
+  position: relative;
+}
+
+.formCheckboxInput {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.formCheckboxBox {
+  width: 10px;
+  height: 10px;
+  border: 1px solid #849091;
+  border-radius: 2px;
+  background-color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+  color: transparent;
+  font-size: 8px;
+  line-height: 1;
+  margin-top: 1px;
+}
+
+.formCheckboxInput:checked + .formCheckboxBox {
+  background-color: #5ab828;
+  border-color: #5ab828;
+  color: #fff;
+}
+
+.formCheckboxText {
+  font-size: 9px;
+  color: #cfd4e8;
+  line-height: 1.25;
+}
+
+.formCheckboxError {
+  font-size: 10px;
+  color: #f91717;
+  margin-left: 16px;
+}

@@ -1,0 +1,70 @@
+.formPhoneInput {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.formPhoneInputLabel {
+  font-size: 10px;
+  font-weight: 500;
+  color: #c6cce0;
+}
+
+.formPhoneInputWrap {
+  display: flex;
+  height: 26px;
+  border-radius: 4px;
+  width: 100%;
+  background-color: #f1f3f6;
+  border: 1px solid #e8eaf0;
+  transition: border-color 0.2s ease;
+}
+
+.formPhoneInputCountry {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px 0 0 4px;
+  background-color: #fff;
+  min-width: 24px;
+}
+
+.flag {
+  font-size: 11px;
+}
+
+.formPhoneInputField {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0 8px;
+}
+
+.formPhoneInputInput {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  width: 100%;
+  font-size: 12px;
+  font-weight: 400;
+  color: #20273a;
+}
+
+.formPhoneInputInput::placeholder {
+  color: #777b8b;
+}
+
+.focused {
+  border-color: #5ab828;
+}
+
+.error {
+  border-color: #f91717;
+}
+
+.formPhoneInputError {
+  font-size: 10px;
+  color: #f91717;
+  font-weight: 400;
+}
