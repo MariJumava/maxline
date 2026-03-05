@@ -140,10 +140,10 @@
     width: 550px;
   }
 
-  /* .registartionPage__logo {
+  .registartionPage__logo {
     justify-content: flex-start;
     padding-left: 24vw;
-  } */
+  }
 }
 
 @media only screen and (max-width: 1024px) {
@@ -185,7 +185,7 @@
   }
 
   .registartionPage__blueGold {
-    top: 65%;
+    top: 50%;
     right: 0;
     width: 170px;
     z-index: 5;
@@ -242,5 +242,12 @@
 
   .registartionPage__blueGold {
     top: 32%;
+  }
+
+  .registartionPage__registrAside {
+    height: 300px;
+  }
+  .registartionPage__blueGold {
+    top: 45%;
   }
 }

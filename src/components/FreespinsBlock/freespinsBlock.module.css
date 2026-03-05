@@ -186,3 +186,32 @@
     }
   }
 }
+
+@media (max-width: 768px) {
+  .freespinsBlock__bg {
+    top: -10%;
+    left: 50%;
+    width: 90%;
+  }
+
+  .freespinsBlock__fireLeft,
+  .freespinsBlock__fireRight {
+    top: -25%;
+    left: -10%;
+    width: 120%;
+  }
+  .freespinsBlock__spinsCount {
+    top: 0;
+    left: 0;
+  }
+  .freespinsBlock__spinsText {
+    top: 36%;
+    left: 2%;
+  }
+  .freespinsBlock__spinsForRegistr {
+    top: 59%;
+    left: 8%;
+    font-size: 36px;
+  }
+
+}
