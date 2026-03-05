@@ -7,9 +7,15 @@ module.exports = {
   ],
   framework: {
     name: "@storybook/react-webpack5",
-    options: {},
+    options: {
+      legacyRootApi: false,
+    },
   },
   docs: {
     autodocs: "tag",
   },
+  babel: async (options) => ({
+    ...options,
+    presets: [...(options.presets || []), require.resolve("@babel/preset-typescript")],
+  }),
 };

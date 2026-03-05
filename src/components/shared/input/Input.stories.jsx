@@ -1,4 +1,15 @@
 import Input from "./Input";
+import { useForm } from "react-hook-form";
+
+function InputStoryTemplate(args) {
+  const { register } = useForm({
+    defaultValues: {
+      password: "",
+    },
+  });
+
+  return <Input {...args} register={register} name="password" />;
+}
 
 export default {
   title: "Shared/Input",
@@ -6,20 +17,18 @@ export default {
 };
 
 export const Default = {
+  render: (args) => <InputStoryTemplate {...args} />,
   args: {
-    value: "",
     placeholder: "Придумайте пароль",
-    onChange: () => {},
-    type: "text",
+    type: "password",
   },
 };
 
 export const Error = {
+  render: (args) => <InputStoryTemplate {...args} />,
   args: {
-    value: "",
     placeholder: "Придумайте пароль",
-    onChange: () => {},
-    type: "text",
-    error: true,
+    type: "password",
+    error: "Пароль должен содержать минимум 6 символов",
   },
 };

@@ -95,6 +95,41 @@
   transform: scaleX(-1);
 }
 
+@media (max-width: 1600px) {
+
+  .freespinsBlock__bg {
+    top: 0;
+    left: 60%;
+    min-width: 545px;
+    width: 545px
+  }
+
+  .freespinsBlock__fireLeft,
+  .freespinsBlock__fireRight {
+    top: -15%;
+    left: 10%;
+    width: 100%;
+  }
+
+  .freespinsBlock__spinsCount {
+    left: 23%;
+    top: 6%;
+    font-size: 230px;
+  }
+
+  .freespinsBlock__spinsText {
+    top: 39%;
+    left: 20%;
+    font-size: 64px;
+  }
+
+  .freespinsBlock__spinsForRegistr {
+    top: 54%;
+    left: 23%;
+    font-size: 42px;
+  }
+}
+
 @media (max-width: 1024px) {
   .freespinsBlock {
     width: min(94vw, 460px);
@@ -104,6 +139,7 @@
   .freespinsBlock__bg {
     top: 2%;
     width: 100%;
+    min-width: 375px;
   }
 
   .freespinsBlock__spinsCount {
@@ -114,23 +150,24 @@
   }
 
   .freespinsBlock__spinsText {
-    top: 52%;
-    font-size: clamp(50px, 10vw, 64px);
+    top: 58%;
+    left: 19%;
+    font-size: clamp(50px, 10vw, 56px);
     line-height: 0.85;
   }
 
   .freespinsBlock__spinsForRegistr {
-    top: 73%;
-    font-size: clamp(34px, 8.2vw, 56px);
+    top: 83%;
+    font-size: clamp(34px, 8.2vw, 36px);
     line-height: 0.95;
     text-shadow: 0 4px 1px #000;
   }
 
   .freespinsBlock__fireLeft,
   .freespinsBlock__fireRight {
-    top: -17%;
-    left: -14%;
-    width: 127%;
+    top: -18%;
+    left: -2%;
+    width: 125%;
   }
 
   .freespinsBlock__fireRight {

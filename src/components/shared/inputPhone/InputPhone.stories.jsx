@@ -1,4 +1,15 @@
 import InputPhone from "./InputPhone";
+import { useForm } from "react-hook-form";
+
+function InputPhoneStoryTemplate(args) {
+  const { register } = useForm({
+    defaultValues: {
+      phone: "+375 ",
+    },
+  });
+
+  return <InputPhone {...args} register={register} name="phone" />;
+}
 
 export default {
   title: "Shared/InputPhone",
@@ -6,10 +17,8 @@ export default {
 };
 
 export const Default = {
+  render: (args) => <InputPhoneStoryTemplate {...args} />,
   args: {
-    value: "+375 ",
     placeholder: "+375 XX XXX XX XX",
-    onChange: () => {},
-    type: "tel",
   },
 };

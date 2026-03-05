@@ -1,0 +1,2286 @@
+0 verbose cli [
+0 verbose cli   '/opt/homebrew/Cellar/node/17.9.0/bin/node',
+0 verbose cli   '/opt/homebrew/bin/npm',
+0 verbose cli   'install',
+0 verbose cli   '-D',
+0 verbose cli   '@storybook/react-webpack5@7.6.20',
+0 verbose cli   '@storybook/addon-essentials@7.6.20',
+0 verbose cli   '@storybook/addon-links@7.6.20',
+0 verbose cli   '@storybook/addon-interactions@7.6.20',
+0 verbose cli   '--legacy-peer-deps'
+0 verbose cli ]
+1 info using npm@8.5.5
+2 info using node@v17.9.0
+3 timing npm:load:whichnode Completed in 0ms
+4 timing config:load:defaults Completed in 0ms
+5 timing config:load:file:/opt/homebrew/lib/node_modules/npm/npmrc Completed in 2ms
+6 timing config:load:builtin Completed in 2ms
+7 timing config:load:cli Completed in 0ms
+8 timing config:load:env Completed in 1ms
+9 timing config:load:file:/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/.npmrc Completed in 0ms
+10 timing config:load:project Completed in 2ms
+11 timing config:load:file:/Users/marfavasilevnainbox.ru/.npmrc Completed in 0ms
+12 timing config:load:user Completed in 0ms
+13 timing config:load:file:/opt/homebrew/etc/npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:validate Completed in 0ms
+16 timing config:load:credentials Completed in 0ms
+17 timing config:load:setEnvs Completed in 1ms
+18 timing config:load Completed in 6ms
+19 timing npm:load:configload Completed in 7ms
+20 timing npm:load:setTitle Completed in 2ms
+21 timing config:load:flatten Completed in 1ms
+22 timing npm:load:display Completed in 1ms
+23 verbose logfile /Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/.npm-cache/_logs/2026-03-05T06_56_19_650Z-debug-0.log
+24 timing npm:load:logFile Completed in 1ms
+25 timing npm:load:timers Completed in 0ms
+26 timing npm:load:configScope Completed in 0ms
+27 timing npm:load Completed in 12ms
+28 timing arborist:ctor Completed in 0ms
+29 timing idealTree:init Completed in 232ms
+30 timing idealTree:userRequests Completed in 1ms
+31 silly idealTree buildDeps
+32 silly fetch manifest @storybook/react-webpack5@7.6.20
+33 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+34 http fetch GET 200 https://registry.npmjs.org/@storybook%2freact-webpack5 797ms (cache miss)
+35 silly fetch manifest @storybook/addon-essentials@7.6.20
+36 http fetch GET 200 https://registry.npmjs.org/@storybook%2faddon-essentials 575ms (cache miss)
+37 silly fetch manifest @storybook/addon-links@7.6.20
+38 http fetch GET 200 https://registry.npmjs.org/@storybook%2faddon-links 830ms (cache miss)
+39 silly fetch manifest @storybook/addon-interactions@7.6.20
+40 http fetch GET 200 https://registry.npmjs.org/@storybook%2faddon-interactions 613ms (cache miss)
+41 silly placeDep ROOT @storybook/addon-essentials@7.6.20 OK for: maxline@0.1.0 want: 7.6.20
+42 silly placeDep ROOT @storybook/addon-interactions@7.6.20 OK for: maxline@0.1.0 want: 7.6.20
+43 silly placeDep ROOT @storybook/addon-links@7.6.20 OK for: maxline@0.1.0 want: 7.6.20
+44 silly placeDep ROOT @storybook/react-webpack5@7.6.20 OK for: maxline@0.1.0 want: 7.6.20
+45 silly fetch manifest ts-dedent@^2.0.0
+46 silly fetch manifest @storybook/addon-docs@7.6.20
+47 silly fetch manifest @storybook/core-common@7.6.20
+48 silly fetch manifest @storybook/manager-api@7.6.20
+49 silly fetch manifest @storybook/node-logger@7.6.20
+50 silly fetch manifest @storybook/preview-api@7.6.20
+51 silly fetch manifest @storybook/addon-actions@7.6.20
+52 silly fetch manifest @storybook/addon-measure@7.6.20
+53 silly fetch manifest @storybook/addon-outline@7.6.20
+54 silly fetch manifest @storybook/addon-controls@7.6.20
+55 silly fetch manifest @storybook/addon-toolbars@7.6.20
+56 silly fetch manifest @storybook/addon-viewport@7.6.20
+57 silly fetch manifest @storybook/addon-highlight@7.6.20
+58 silly fetch manifest @storybook/addon-backgrounds@7.6.20
+59 silly fetch manifest polished@^4.2.2
+60 silly fetch manifest ts-dedent@^2.2.0
+61 silly fetch manifest @storybook/types@7.6.20
+62 silly fetch manifest @storybook/global@^5.0.0
+63 silly fetch manifest @storybook/csf@^0.1.2
+64 silly fetch manifest @types/node@^18.0.0
+65 silly fetch manifest @storybook/react@7.6.20
+66 silly fetch manifest @storybook/builder-webpack5@7.6.20
+67 silly fetch manifest @storybook/preset-react-webpack@7.6.20
+68 http fetch GET 200 https://registry.npmjs.org/ts-dedent 20ms (cache hit)
+69 http fetch GET 200 https://registry.npmjs.org/@storybook%2fcsf 16ms (cache hit)
+70 http fetch GET 200 https://registry.npmjs.org/@storybook%2fglobal 18ms (cache hit)
+71 http fetch GET 200 https://registry.npmjs.org/@storybook%2ftypes 21ms (cache hit)
+72 http fetch GET 200 https://registry.npmjs.org/@storybook%2fpreview-api 25ms (cache hit)
+73 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 26ms (cache hit)
+74 http fetch GET 200 https://registry.npmjs.org/@storybook%2fcore-common 44ms (cache hit)
+75 http fetch GET 200 https://registry.npmjs.org/@storybook%2fnode-logger 53ms (cache hit)
+76 http fetch GET 200 https://registry.npmjs.org/polished 681ms (cache miss)
+77 http fetch GET 200 https://registry.npmjs.org/@storybook%2faddon-highlight 3446ms (cache miss)
+78 http fetch GET 200 https://registry.npmjs.org/@storybook%2fmanager-api 3619ms (cache miss)
+79 http fetch GET 200 https://registry.npmjs.org/@storybook%2faddon-outline 4864ms (cache miss)
+80 http fetch GET 200 https://registry.npmjs.org/@storybook%2faddon-measure 5465ms (cache miss)
+81 http fetch GET 200 https://registry.npmjs.org/@storybook%2faddon-docs 5586ms (cache miss)
+82 http fetch GET 200 https://registry.npmjs.org/@storybook%2fpreset-react-webpack 5914ms (cache miss)
+83 http fetch GET 200 https://registry.npmjs.org/@storybook%2faddon-toolbars 6065ms (cache miss)
+84 http fetch GET 200 https://registry.npmjs.org/@storybook%2faddon-actions 6111ms (cache miss)
+85 http fetch GET 200 https://registry.npmjs.org/@storybook%2faddon-controls 6618ms (cache miss)
+86 http fetch GET 200 https://registry.npmjs.org/@storybook%2freact 8029ms (cache miss)
+87 http fetch GET 200 https://registry.npmjs.org/@storybook%2faddon-viewport 8650ms (cache miss)
+88 http fetch GET 200 https://registry.npmjs.org/@storybook%2fbuilder-webpack5 10234ms (cache miss)
+89 http fetch GET 200 https://registry.npmjs.org/@storybook%2faddon-backgrounds 12859ms (cache miss)
+90 timing idealTree:#root Completed in 15716ms
+91 silly placeDep ROOT @storybook/addon-actions@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+92 silly placeDep ROOT @storybook/addon-backgrounds@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+93 silly placeDep ROOT @storybook/addon-controls@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+94 silly placeDep ROOT @storybook/addon-docs@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+95 silly placeDep ROOT @storybook/addon-highlight@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+96 silly placeDep ROOT @storybook/addon-measure@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+97 silly placeDep ROOT @storybook/addon-outline@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+98 silly placeDep ROOT @storybook/addon-toolbars@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+99 silly placeDep ROOT @storybook/addon-viewport@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+100 silly placeDep ROOT @storybook/core-common@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+101 silly placeDep ROOT @storybook/manager-api@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+102 silly placeDep ROOT @storybook/node-logger@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+103 silly placeDep ROOT @storybook/preview-api@7.6.20 OK for: @storybook/addon-essentials@7.6.20 want: 7.6.20
+104 silly placeDep ROOT ts-dedent@2.2.0 OK for: @storybook/addon-essentials@7.6.20 want: ^2.0.0
+105 silly fetch manifest uuid@^9.0.0
+106 silly fetch manifest @types/uuid@^9.0.1
+107 silly fetch manifest @storybook/core-events@7.6.20
+108 silly fetch manifest memoizerific@^1.11.3
+109 silly fetch manifest @storybook/blocks@7.6.20
+110 silly fetch manifest fs-extra@^11.1.0
+111 silly fetch manifest remark-slug@^6.0.0
+112 silly fetch manifest @mdx-js/react@^2.1.5
+113 silly fetch manifest @jest/transform@^29.3.1
+114 silly fetch manifest @storybook/theming@7.6.20
+115 silly fetch manifest @storybook/mdx2-csf@^1.0.0
+116 silly fetch manifest @storybook/csf-tools@7.6.20
+117 silly fetch manifest @storybook/components@7.6.20
+118 silly fetch manifest @storybook/csf-plugin@7.6.20
+119 silly fetch manifest remark-external-links@^8.0.0
+120 silly fetch manifest @storybook/postinstall@7.6.20
+121 silly fetch manifest @storybook/client-logger@7.6.20
+122 silly fetch manifest @storybook/react-dom-shim@7.6.20
+123 silly fetch manifest tiny-invariant@^1.3.1
+124 silly fetch manifest glob@^10.0.0
+125 silly fetch manifest esbuild@^0.18.0
+126 silly fetch manifest find-up@^5.0.0
+127 silly fetch manifest pkg-dir@^5.0.0
+128 silly fetch manifest handlebars@^4.7.7
+129 silly fetch manifest node-fetch@^2.0.0
+130 silly fetch manifest pretty-hrtime@^1.0.3
+131 silly fetch manifest esbuild-register@^3.5.0
+132 silly fetch manifest @types/node-fetch@^2.6.4
+133 silly fetch manifest file-system-cache@2.3.0
+134 silly fetch manifest @types/pretty-hrtime@^1.0.0
+135 silly fetch manifest @types/find-cache-dir@^3.2.1
+136 silly fetch manifest lazy-universal-dotenv@^4.0.0
+137 silly fetch manifest store2@^2.14.2
+138 silly fetch manifest telejson@^7.2.0
+139 silly fetch manifest @storybook/router@7.6.20
+140 silly fetch manifest @storybook/channels@7.6.20
+141 silly fetch manifest synchronous-promise@^2.0.15
+142 http fetch GET 200 https://registry.npmjs.org/handlebars 28ms (cache hit)
+143 http fetch GET 200 https://registry.npmjs.org/fs-extra 39ms (cache hit)
+144 http fetch GET 200 https://registry.npmjs.org/glob 31ms (cache hit)
+145 http fetch GET 200 https://registry.npmjs.org/tiny-invariant 34ms (cache hit)
+146 http fetch GET 200 https://registry.npmjs.org/@types%2ffind-cache-dir 27ms (cache hit)
+147 http fetch GET 200 https://registry.npmjs.org/memoizerific 45ms (cache hit)
+148 http fetch GET 200 https://registry.npmjs.org/esbuild-register 29ms (cache hit)
+149 http fetch GET 200 https://registry.npmjs.org/@types%2fnode-fetch 29ms (cache hit)
+150 http fetch GET 200 https://registry.npmjs.org/pkg-dir 33ms (cache hit)
+151 http fetch GET 200 https://registry.npmjs.org/lazy-universal-dotenv 28ms (cache hit)
+152 http fetch GET 200 https://registry.npmjs.org/pretty-hrtime 31ms (cache hit)
+153 http fetch GET 200 https://registry.npmjs.org/find-up 33ms (cache hit)
+154 http fetch GET 200 https://registry.npmjs.org/telejson 27ms (cache hit)
+155 http fetch GET 200 https://registry.npmjs.org/node-fetch 32ms (cache hit)
+156 http fetch GET 200 https://registry.npmjs.org/esbuild 36ms (cache hit)
+157 http fetch GET 200 https://registry.npmjs.org/file-system-cache 35ms (cache hit)
+158 http fetch GET 200 https://registry.npmjs.org/synchronous-promise 32ms (cache hit)
+159 http fetch GET 200 https://registry.npmjs.org/@types%2fpretty-hrtime 36ms (cache hit)
+160 http fetch GET 200 https://registry.npmjs.org/@storybook%2fcsf-tools 48ms (cache hit)
+161 http fetch GET 200 https://registry.npmjs.org/@storybook%2fcore-events 61ms (cache hit)
+162 http fetch GET 200 https://registry.npmjs.org/@storybook%2fclient-logger 58ms (cache hit)
+163 http fetch GET 200 https://registry.npmjs.org/@storybook%2fchannels 57ms (cache hit)
+164 http fetch GET 200 https://registry.npmjs.org/store2 160ms (cache miss)
+165 http fetch GET 200 https://registry.npmjs.org/uuid 264ms (cache miss)
+166 http fetch GET 200 https://registry.npmjs.org/remark-slug 366ms (cache miss)
+167 http fetch GET 200 https://registry.npmjs.org/@types%2fuuid 607ms (cache miss)
+168 http fetch GET 200 https://registry.npmjs.org/@jest%2ftransform 612ms (cache miss)
+169 http fetch GET 200 https://registry.npmjs.org/remark-external-links 619ms (cache miss)
+170 http fetch GET 200 https://registry.npmjs.org/@storybook%2freact-dom-shim 638ms (cache miss)
+171 http fetch GET 200 https://registry.npmjs.org/@storybook%2fmdx2-csf 918ms (cache miss)
+172 http fetch GET 200 https://registry.npmjs.org/@mdx-js%2freact 1842ms (cache miss)
+173 http fetch GET 200 https://registry.npmjs.org/@storybook%2frouter 1832ms (cache miss)
+174 http fetch GET 200 https://registry.npmjs.org/@storybook%2fcsf-plugin 2707ms (cache miss)
+175 http fetch GET 200 https://registry.npmjs.org/@storybook%2fblocks 2893ms (cache miss)
+176 http fetch GET 200 https://registry.npmjs.org/@storybook%2fcomponents 3360ms (cache miss)
+177 http fetch GET 200 https://registry.npmjs.org/@storybook%2ftheming 3900ms (cache miss)
+178 http fetch GET 200 https://registry.npmjs.org/@storybook%2fpostinstall 3991ms (cache miss)
+179 timing idealTree:node_modules/@storybook/addon-essentials Completed in 4016ms
+180 silly placeDep ROOT @storybook/core-events@7.6.20 OK for: @storybook/addon-actions@7.6.20 want: 7.6.20
+181 silly placeDep ROOT @storybook/global@5.0.0 OK for: @storybook/addon-actions@7.6.20 want: ^5.0.0
+182 silly placeDep ROOT @types/uuid@9.0.8 OK for: @storybook/addon-actions@7.6.20 want: ^9.0.1
+183 silly placeDep ROOT polished@4.3.1 OK for: @storybook/addon-actions@7.6.20 want: ^4.2.2
+184 silly placeDep node_modules/@storybook/addon-actions uuid@9.0.1 OK for: @storybook/addon-actions@7.6.20 want: ^9.0.0
+185 timing idealTree:node_modules/@storybook/addon-actions Completed in 4ms
+186 silly placeDep ROOT memoizerific@1.11.3 OK for: @storybook/addon-backgrounds@7.6.20 want: ^1.11.3
+187 silly fetch manifest map-or-similar@^1.5.0
+188 http fetch GET 200 https://registry.npmjs.org/map-or-similar 3ms (cache hit)
+189 timing idealTree:node_modules/@storybook/addon-backgrounds Completed in 3ms
+190 silly placeDep ROOT @storybook/blocks@7.6.20 OK for: @storybook/addon-controls@7.6.20 want: 7.6.20
+191 silly fetch manifest tocbot@^4.20.1
+192 silly fetch manifest @types/lodash@^4.14.167
+193 silly fetch manifest react-colorful@^5.1.2
+194 silly fetch manifest markdown-to-jsx@^7.1.8
+195 silly fetch manifest @storybook/docs-tools@7.6.20
+196 http fetch GET 200 https://registry.npmjs.org/@types%2flodash 220ms (cache miss)
+197 http fetch GET 200 https://registry.npmjs.org/react-colorful 307ms (cache miss)
+198 http fetch GET 200 https://registry.npmjs.org/tocbot 734ms (cache miss)
+199 http fetch GET 200 https://registry.npmjs.org/markdown-to-jsx 895ms (cache miss)
+200 http fetch GET 200 https://registry.npmjs.org/@storybook%2fdocs-tools 1129ms (cache miss)
+201 timing idealTree:node_modules/@storybook/addon-controls Completed in 1133ms
+202 silly placeDep node_modules/@storybook/addon-docs @jest/transform@29.7.0 OK for: @storybook/addon-docs@7.6.20 want: ^29.3.1
+203 silly placeDep ROOT @mdx-js/react@2.3.0 OK for: @storybook/addon-docs@7.6.20 want: ^2.1.5
+204 silly placeDep ROOT @storybook/client-logger@7.6.20 OK for: @storybook/addon-docs@7.6.20 want: 7.6.20
+205 silly placeDep ROOT @storybook/components@7.6.20 OK for: @storybook/addon-docs@7.6.20 want: 7.6.20
+206 silly placeDep ROOT @storybook/csf-plugin@7.6.20 OK for: @storybook/addon-docs@7.6.20 want: 7.6.20
+207 silly placeDep ROOT @storybook/csf-tools@7.6.20 OK for: @storybook/addon-docs@7.6.20 want: 7.6.20
+208 silly placeDep ROOT @storybook/mdx2-csf@1.1.0 OK for: @storybook/addon-docs@7.6.20 want: ^1.0.0
+209 silly placeDep ROOT @storybook/postinstall@7.6.20 OK for: @storybook/addon-docs@7.6.20 want: 7.6.20
+210 silly placeDep ROOT @storybook/react-dom-shim@7.6.20 OK for: @storybook/addon-docs@7.6.20 want: 7.6.20
+211 silly placeDep ROOT @storybook/theming@7.6.20 OK for: @storybook/addon-docs@7.6.20 want: 7.6.20
+212 silly placeDep ROOT @storybook/types@7.6.20 OK for: @storybook/addon-docs@7.6.20 want: 7.6.20
+213 silly placeDep node_modules/@storybook/addon-docs fs-extra@11.3.4 OK for: @storybook/addon-docs@7.6.20 want: ^11.1.0
+214 silly placeDep ROOT remark-external-links@8.0.0 OK for: @storybook/addon-docs@7.6.20 want: ^8.0.0
+215 silly placeDep ROOT remark-slug@6.1.0 OK for: @storybook/addon-docs@7.6.20 want: ^6.0.0
+216 silly fetch manifest jest-util@^29.7.0
+217 silly fetch manifest @jest/types@^29.6.3
+218 silly fetch manifest jest-haste-map@^29.7.0
+219 silly fetch manifest jest-regex-util@^29.6.3
+220 silly fetch manifest write-file-atomic@^4.0.2
+221 silly fetch manifest @types/mdx@^2.0.0
+222 silly fetch manifest use-resize-observer@^9.1.0
+223 silly fetch manifest @radix-ui/react-select@^1.2.2
+224 silly fetch manifest @radix-ui/react-toolbar@^1.0.4
+225 silly fetch manifest unplugin@^1.3.1
+226 silly fetch manifest recast@^0.23.1
+227 silly fetch manifest @emotion/use-insertion-effect-with-fallbacks@^1.0.0
+228 silly fetch manifest extend@^3.0.0
+229 silly fetch manifest is-absolute-url@^3.0.0
+230 silly fetch manifest unist-util-visit@^2.0.0
+231 silly fetch manifest mdast-util-definitions@^4.0.0
+232 silly fetch manifest space-separated-tokens@^1.0.0
+233 silly fetch manifest github-slugger@^1.0.0
+234 silly fetch manifest mdast-util-to-string@^1.0.0
+235 http fetch GET 200 https://registry.npmjs.org/write-file-atomic 7ms (cache hit)
+236 http fetch GET 200 https://registry.npmjs.org/recast 7ms (cache hit)
+237 http fetch GET 200 https://registry.npmjs.org/unplugin 166ms (cache miss)
+238 http fetch GET 200 https://registry.npmjs.org/extend 167ms (cache miss)
+239 http fetch GET 200 https://registry.npmjs.org/space-separated-tokens 192ms (cache miss)
+240 http fetch GET 200 https://registry.npmjs.org/unist-util-visit 223ms (cache miss)
+241 http fetch GET 200 https://registry.npmjs.org/jest-regex-util 224ms (cache miss)
+242 http fetch GET 200 https://registry.npmjs.org/@types%2fmdx 317ms (cache miss)
+243 http fetch GET 200 https://registry.npmjs.org/@emotion%2fuse-insertion-effect-with-fallbacks 333ms (cache miss)
+244 http fetch GET 200 https://registry.npmjs.org/jest-util 339ms (cache miss)
+245 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-string 342ms (cache miss)
+246 http fetch GET 200 https://registry.npmjs.org/jest-haste-map 349ms (cache miss)
+247 http fetch GET 200 https://registry.npmjs.org/is-absolute-url 359ms (cache miss)
+248 http fetch GET 200 https://registry.npmjs.org/mdast-util-definitions 393ms (cache miss)
+249 http fetch GET 200 https://registry.npmjs.org/@jest%2ftypes 395ms (cache miss)
+250 http fetch GET 200 https://registry.npmjs.org/github-slugger 426ms (cache miss)
+251 http fetch GET 200 https://registry.npmjs.org/use-resize-observer 613ms (cache miss)
+252 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-toolbar 1044ms (cache miss)
+253 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-select 1114ms (cache miss)
+254 timing idealTree:node_modules/@storybook/addon-docs Completed in 1126ms
+255 silly placeDep ROOT @types/mdx@2.0.13 OK for: @mdx-js/react@2.3.0 want: ^2.0.0
+256 timing idealTree:node_modules/@mdx-js/react Completed in 0ms
+257 timing idealTree:node_modules/@storybook/addon-highlight Completed in 0ms
+258 timing idealTree:node_modules/@storybook/addon-interactions Completed in 0ms
+259 silly placeDep ROOT @storybook/csf@0.1.13 OK for: @storybook/addon-links@7.6.20 want: ^0.1.2
+260 silly fetch manifest type-fest@^2.19.0
+261 http fetch GET 200 https://registry.npmjs.org/type-fest 2ms (cache hit)
+262 timing idealTree:node_modules/@storybook/addon-links Completed in 4ms
+263 silly placeDep ROOT tiny-invariant@1.3.3 OK for: @storybook/addon-measure@7.6.20 want: ^1.3.1
+264 timing idealTree:node_modules/@storybook/addon-measure Completed in 1ms
+265 timing idealTree:node_modules/@storybook/addon-outline Completed in 0ms
+266 timing idealTree:node_modules/@storybook/addon-toolbars Completed in 0ms
+267 timing idealTree:node_modules/@storybook/addon-viewport Completed in 0ms
+268 silly placeDep ROOT @storybook/channels@7.6.20 OK for: @storybook/blocks@7.6.20 want: 7.6.20
+269 silly placeDep ROOT @storybook/docs-tools@7.6.20 OK for: @storybook/blocks@7.6.20 want: 7.6.20
+270 silly placeDep ROOT @types/lodash@4.17.24 OK for: @storybook/blocks@7.6.20 want: ^4.14.167
+271 silly placeDep ROOT markdown-to-jsx@7.7.17 OK for: @storybook/blocks@7.6.20 want: ^7.1.8
+272 silly placeDep ROOT react-colorful@5.6.1 OK for: @storybook/blocks@7.6.20 want: ^5.1.2
+273 silly placeDep ROOT telejson@7.2.0 OK for: @storybook/blocks@7.6.20 want: ^7.2.0
+274 silly placeDep ROOT tocbot@4.36.4 OK for: @storybook/blocks@7.6.20 want: ^4.20.1
+275 silly fetch manifest assert@^2.1.0
+276 silly fetch manifest @types/doctrine@^0.0.3
+277 http fetch GET 200 https://registry.npmjs.org/@types%2fdoctrine 83ms (cache miss)
+278 http fetch GET 200 https://registry.npmjs.org/assert 270ms (cache miss)
+279 timing idealTree:node_modules/@storybook/blocks Completed in 273ms
+280 timing idealTree:node_modules/@storybook/channels Completed in 0ms
+281 timing idealTree:node_modules/@storybook/client-logger Completed in 0ms
+282 silly placeDep ROOT @radix-ui/react-select@1.2.2 OK for: @storybook/components@7.6.20 want: ^1.2.2
+283 silly placeDep ROOT @radix-ui/react-toolbar@1.1.11 OK for: @storybook/components@7.6.20 want: ^1.0.4
+284 silly placeDep ROOT use-resize-observer@9.1.0 OK for: @storybook/components@7.6.20 want: ^9.1.0
+285 silly fetch manifest aria-hidden@^1.1.1
+286 silly fetch manifest @radix-ui/number@1.0.1
+287 silly fetch manifest @radix-ui/react-id@1.0.1
+288 silly fetch manifest @radix-ui/primitive@1.0.1
+289 silly fetch manifest react-remove-scroll@2.5.5
+290 silly fetch manifest @radix-ui/react-slot@1.0.2
+291 silly fetch manifest @radix-ui/react-popper@1.1.2
+292 silly fetch manifest @radix-ui/react-portal@1.0.3
+293 silly fetch manifest @radix-ui/react-context@1.0.1
+294 silly fetch manifest @radix-ui/react-direction@1.0.1
+295 silly fetch manifest @radix-ui/react-primitive@1.0.3
+296 silly fetch manifest @radix-ui/react-collection@1.0.3
+297 silly fetch manifest @radix-ui/react-focus-scope@1.0.3
+298 silly fetch manifest @radix-ui/react-compose-refs@1.0.1
+299 silly fetch manifest @radix-ui/react-focus-guards@1.0.1
+300 silly fetch manifest @radix-ui/react-use-previous@1.0.1
+301 silly fetch manifest @radix-ui/react-visually-hidden@1.0.3
+302 silly fetch manifest @radix-ui/react-use-callback-ref@1.0.1
+303 silly fetch manifest @radix-ui/react-dismissable-layer@1.0.4
+304 silly fetch manifest @radix-ui/react-use-layout-effect@1.0.1
+305 silly fetch manifest @radix-ui/react-use-controllable-state@1.0.1
+306 silly fetch manifest @radix-ui/primitive@1.1.3
+307 silly fetch manifest @radix-ui/react-context@1.1.2
+308 silly fetch manifest @radix-ui/react-direction@1.1.1
+309 silly fetch manifest @radix-ui/react-primitive@2.1.3
+310 silly fetch manifest @radix-ui/react-separator@1.1.7
+311 silly fetch manifest @radix-ui/react-roving-focus@1.1.11
+312 silly fetch manifest @radix-ui/react-toggle-group@1.1.11
+313 silly fetch manifest @juggle/resize-observer@^3.3.1
+314 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2fprimitive 114ms (cache miss)
+315 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-id 232ms (cache miss)
+316 http fetch GET 200 https://registry.npmjs.org/aria-hidden 272ms (cache miss)
+317 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-collection 397ms (cache miss)
+318 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-context 400ms (cache miss)
+319 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-compose-refs 418ms (cache miss)
+320 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-direction 427ms (cache miss)
+321 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-slot 456ms (cache miss)
+322 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-use-callback-ref 459ms (cache miss)
+323 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-use-controllable-state 633ms (cache miss)
+324 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-use-previous 669ms (cache miss)
+325 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-use-layout-effect 680ms (cache miss)
+326 http fetch GET 200 https://registry.npmjs.org/@juggle%2fresize-observer 799ms (cache miss)
+327 http fetch GET 200 https://registry.npmjs.org/react-remove-scroll 803ms (cache miss)
+328 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2fnumber 856ms (cache miss)
+329 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-focus-guards 997ms (cache miss)
+330 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-primitive 1048ms (cache miss)
+331 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-separator 1076ms (cache miss)
+332 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-focus-scope 1099ms (cache miss)
+333 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-portal 1163ms (cache miss)
+334 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-toggle-group 1364ms (cache miss)
+335 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-visually-hidden 1492ms (cache miss)
+336 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-roving-focus 1674ms (cache miss)
+337 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-dismissable-layer 1793ms (cache miss)
+338 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-popper 2151ms (cache miss)
+339 timing idealTree:node_modules/@storybook/components Completed in 2155ms
+340 silly placeDep ROOT @radix-ui/number@1.0.1 OK for: @radix-ui/react-select@1.2.2 want: 1.0.1
+341 silly placeDep ROOT @radix-ui/primitive@1.0.1 OK for: @radix-ui/react-select@1.2.2 want: 1.0.1
+342 silly placeDep ROOT @radix-ui/react-collection@1.0.3 OK for: @radix-ui/react-select@1.2.2 want: 1.0.3
+343 silly placeDep ROOT @radix-ui/react-compose-refs@1.0.1 OK for: @radix-ui/react-select@1.2.2 want: 1.0.1
+344 silly placeDep ROOT @radix-ui/react-context@1.0.1 OK for: @radix-ui/react-select@1.2.2 want: 1.0.1
+345 silly placeDep ROOT @radix-ui/react-direction@1.0.1 OK for: @radix-ui/react-select@1.2.2 want: 1.0.1
+346 silly placeDep ROOT @radix-ui/react-dismissable-layer@1.0.4 OK for: @radix-ui/react-select@1.2.2 want: 1.0.4
+347 silly placeDep ROOT @radix-ui/react-focus-guards@1.0.1 OK for: @radix-ui/react-select@1.2.2 want: 1.0.1
+348 silly placeDep ROOT @radix-ui/react-focus-scope@1.0.3 OK for: @radix-ui/react-select@1.2.2 want: 1.0.3
+349 silly placeDep ROOT @radix-ui/react-id@1.0.1 OK for: @radix-ui/react-select@1.2.2 want: 1.0.1
+350 silly placeDep ROOT @radix-ui/react-popper@1.1.2 OK for: @radix-ui/react-select@1.2.2 want: 1.1.2
+351 silly placeDep ROOT @radix-ui/react-portal@1.0.3 OK for: @radix-ui/react-select@1.2.2 want: 1.0.3
+352 silly placeDep ROOT @radix-ui/react-primitive@1.0.3 OK for: @radix-ui/react-select@1.2.2 want: 1.0.3
+353 silly placeDep ROOT @radix-ui/react-slot@1.0.2 OK for: @radix-ui/react-select@1.2.2 want: 1.0.2
+354 silly placeDep ROOT @radix-ui/react-use-callback-ref@1.0.1 OK for: @radix-ui/react-select@1.2.2 want: 1.0.1
+355 silly placeDep ROOT @radix-ui/react-use-controllable-state@1.0.1 OK for: @radix-ui/react-select@1.2.2 want: 1.0.1
+356 silly placeDep ROOT @radix-ui/react-use-layout-effect@1.0.1 OK for: @radix-ui/react-select@1.2.2 want: 1.0.1
+357 silly placeDep ROOT @radix-ui/react-use-previous@1.0.1 OK for: @radix-ui/react-select@1.2.2 want: 1.0.1
+358 silly placeDep ROOT @radix-ui/react-visually-hidden@1.0.3 OK for: @radix-ui/react-select@1.2.2 want: 1.0.3
+359 silly placeDep ROOT aria-hidden@1.2.6 OK for: @radix-ui/react-select@1.2.2 want: ^1.1.1
+360 silly placeDep ROOT react-remove-scroll@2.5.5 OK for: @radix-ui/react-select@1.2.2 want: 2.5.5
+361 silly fetch manifest @radix-ui/react-use-escape-keydown@1.0.3
+362 silly fetch manifest @radix-ui/rect@1.0.1
+363 silly fetch manifest @radix-ui/react-arrow@1.0.3
+364 silly fetch manifest @floating-ui/react-dom@^2.0.0
+365 silly fetch manifest @radix-ui/react-use-rect@1.0.1
+366 silly fetch manifest @radix-ui/react-use-size@1.0.1
+367 silly fetch manifest use-sidecar@^1.1.2
+368 silly fetch manifest use-callback-ref@^1.3.0
+369 silly fetch manifest react-style-singleton@^2.2.1
+370 silly fetch manifest react-remove-scroll-bar@^2.3.3
+371 http fetch GET 200 https://registry.npmjs.org/use-sidecar 274ms (cache miss)
+372 http fetch GET 200 https://registry.npmjs.org/use-callback-ref 286ms (cache miss)
+373 http fetch GET 200 https://registry.npmjs.org/react-style-singleton 306ms (cache miss)
+374 http fetch GET 200 https://registry.npmjs.org/react-remove-scroll-bar 355ms (cache miss)
+375 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-use-escape-keydown 641ms (cache miss)
+376 http fetch GET 200 https://registry.npmjs.org/@floating-ui%2freact-dom 850ms (cache miss)
+377 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2frect 857ms (cache miss)
+378 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-use-rect 913ms (cache miss)
+379 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-use-size 963ms (cache miss)
+380 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-arrow 1287ms (cache miss)
+381 timing idealTree:node_modules/@radix-ui/react-select Completed in 1299ms
+382 timing idealTree:node_modules/@radix-ui/number Completed in 0ms
+383 timing idealTree:node_modules/@radix-ui/primitive Completed in 0ms
+384 timing idealTree:node_modules/@radix-ui/react-collection Completed in 0ms
+385 timing idealTree:node_modules/@radix-ui/react-compose-refs Completed in 0ms
+386 timing idealTree:node_modules/@radix-ui/react-context Completed in 0ms
+387 timing idealTree:node_modules/@radix-ui/react-direction Completed in 0ms
+388 silly placeDep ROOT @radix-ui/react-use-escape-keydown@1.0.3 OK for: @radix-ui/react-dismissable-layer@1.0.4 want: 1.0.3
+389 timing idealTree:node_modules/@radix-ui/react-dismissable-layer Completed in 1ms
+390 timing idealTree:node_modules/@radix-ui/react-focus-guards Completed in 0ms
+391 timing idealTree:node_modules/@radix-ui/react-focus-scope Completed in 0ms
+392 timing idealTree:node_modules/@radix-ui/react-id Completed in 0ms
+393 silly placeDep ROOT @floating-ui/react-dom@2.1.8 OK for: @radix-ui/react-popper@1.1.2 want: ^2.0.0
+394 silly placeDep ROOT @radix-ui/react-arrow@1.0.3 OK for: @radix-ui/react-popper@1.1.2 want: 1.0.3
+395 silly placeDep ROOT @radix-ui/react-use-rect@1.0.1 OK for: @radix-ui/react-popper@1.1.2 want: 1.0.1
+396 silly placeDep ROOT @radix-ui/react-use-size@1.0.1 OK for: @radix-ui/react-popper@1.1.2 want: 1.0.1
+397 silly placeDep ROOT @radix-ui/rect@1.0.1 OK for: @radix-ui/react-popper@1.1.2 want: 1.0.1
+398 silly fetch manifest @floating-ui/dom@^1.7.6
+399 http fetch GET 200 https://registry.npmjs.org/@floating-ui%2fdom 228ms (cache miss)
+400 timing idealTree:node_modules/@radix-ui/react-popper Completed in 230ms
+401 silly placeDep ROOT @floating-ui/dom@1.7.6 OK for: @floating-ui/react-dom@2.1.8 want: ^1.7.6
+402 silly fetch manifest @floating-ui/core@^1.7.5
+403 silly fetch manifest @floating-ui/utils@^0.2.11
+404 http fetch GET 200 https://registry.npmjs.org/@floating-ui%2futils 74ms (cache miss)
+405 http fetch GET 200 https://registry.npmjs.org/@floating-ui%2fcore 161ms (cache miss)
+406 timing idealTree:node_modules/@floating-ui/react-dom Completed in 162ms
+407 silly placeDep ROOT @floating-ui/core@1.7.5 OK for: @floating-ui/dom@1.7.6 want: ^1.7.5
+408 silly placeDep ROOT @floating-ui/utils@0.2.11 OK for: @floating-ui/dom@1.7.6 want: ^0.2.11
+409 timing idealTree:node_modules/@floating-ui/dom Completed in 1ms
+410 timing idealTree:node_modules/@floating-ui/core Completed in 0ms
+411 timing idealTree:node_modules/@floating-ui/utils Completed in 0ms
+412 timing idealTree:node_modules/@radix-ui/react-arrow Completed in 0ms
+413 timing idealTree:node_modules/@radix-ui/react-portal Completed in 0ms
+414 timing idealTree:node_modules/@radix-ui/react-primitive Completed in 0ms
+415 timing idealTree:node_modules/@radix-ui/react-slot Completed in 0ms
+416 silly placeDep node_modules/@radix-ui/react-toolbar @radix-ui/primitive@1.1.3 OK for: @radix-ui/react-toolbar@1.1.11 want: 1.1.3
+417 silly placeDep node_modules/@radix-ui/react-toolbar @radix-ui/react-context@1.1.2 OK for: @radix-ui/react-toolbar@1.1.11 want: 1.1.2
+418 silly placeDep node_modules/@radix-ui/react-toolbar @radix-ui/react-direction@1.1.1 OK for: @radix-ui/react-toolbar@1.1.11 want: 1.1.1
+419 silly placeDep node_modules/@radix-ui/react-toolbar @radix-ui/react-primitive@2.1.3 OK for: @radix-ui/react-toolbar@1.1.11 want: 2.1.3
+420 silly placeDep ROOT @radix-ui/react-roving-focus@1.1.11 OK for: @radix-ui/react-toolbar@1.1.11 want: 1.1.11
+421 silly placeDep ROOT @radix-ui/react-separator@1.1.7 OK for: @radix-ui/react-toolbar@1.1.11 want: 1.1.7
+422 silly placeDep ROOT @radix-ui/react-toggle-group@1.1.11 OK for: @radix-ui/react-toolbar@1.1.11 want: 1.1.11
+423 silly fetch manifest @radix-ui/react-slot@1.2.3
+424 silly fetch manifest @radix-ui/react-id@1.1.1
+425 silly fetch manifest @radix-ui/react-collection@1.1.7
+426 silly fetch manifest @radix-ui/react-compose-refs@1.1.2
+427 silly fetch manifest @radix-ui/react-use-callback-ref@1.1.1
+428 silly fetch manifest @radix-ui/react-use-controllable-state@1.2.2
+429 silly fetch manifest @radix-ui/react-toggle@1.1.10
+430 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-toggle 1622ms (cache miss)
+431 timing idealTree:node_modules/@radix-ui/react-toolbar Completed in 1625ms
+432 silly placeDep node_modules/@radix-ui/react-roving-focus @radix-ui/primitive@1.1.3 OK for: @radix-ui/react-roving-focus@1.1.11 want: 1.1.3
+433 silly placeDep node_modules/@radix-ui/react-roving-focus @radix-ui/react-collection@1.1.7 OK for: @radix-ui/react-roving-focus@1.1.11 want: 1.1.7
+434 silly placeDep node_modules/@radix-ui/react-roving-focus @radix-ui/react-compose-refs@1.1.2 OK for: @radix-ui/react-roving-focus@1.1.11 want: 1.1.2
+435 silly placeDep node_modules/@radix-ui/react-roving-focus @radix-ui/react-context@1.1.2 OK for: @radix-ui/react-roving-focus@1.1.11 want: 1.1.2
+436 silly placeDep node_modules/@radix-ui/react-roving-focus @radix-ui/react-direction@1.1.1 OK for: @radix-ui/react-roving-focus@1.1.11 want: 1.1.1
+437 silly placeDep node_modules/@radix-ui/react-roving-focus @radix-ui/react-id@1.1.1 OK for: @radix-ui/react-roving-focus@1.1.11 want: 1.1.1
+438 silly placeDep node_modules/@radix-ui/react-roving-focus @radix-ui/react-primitive@2.1.3 OK for: @radix-ui/react-roving-focus@1.1.11 want: 2.1.3
+439 silly placeDep node_modules/@radix-ui/react-roving-focus @radix-ui/react-use-callback-ref@1.1.1 OK for: @radix-ui/react-roving-focus@1.1.11 want: 1.1.1
+440 silly placeDep node_modules/@radix-ui/react-roving-focus @radix-ui/react-use-controllable-state@1.2.2 OK for: @radix-ui/react-roving-focus@1.1.11 want: 1.2.2
+441 silly fetch manifest @radix-ui/react-use-layout-effect@1.1.1
+442 silly fetch manifest @radix-ui/react-use-effect-event@0.0.2
+443 http fetch GET 200 https://registry.npmjs.org/@radix-ui%2freact-use-effect-event 72ms (cache miss)
+444 timing idealTree:node_modules/@radix-ui/react-roving-focus Completed in 74ms
+445 silly placeDep node_modules/@radix-ui/react-separator @radix-ui/react-primitive@2.1.3 OK for: @radix-ui/react-separator@1.1.7 want: 2.1.3
+446 timing idealTree:node_modules/@radix-ui/react-separator Completed in 0ms
+447 silly placeDep node_modules/@radix-ui/react-toggle-group @radix-ui/primitive@1.1.3 OK for: @radix-ui/react-toggle-group@1.1.11 want: 1.1.3
+448 silly placeDep node_modules/@radix-ui/react-toggle-group @radix-ui/react-context@1.1.2 OK for: @radix-ui/react-toggle-group@1.1.11 want: 1.1.2
+449 silly placeDep node_modules/@radix-ui/react-toggle-group @radix-ui/react-direction@1.1.1 OK for: @radix-ui/react-toggle-group@1.1.11 want: 1.1.1
+450 silly placeDep node_modules/@radix-ui/react-toggle-group @radix-ui/react-primitive@2.1.3 OK for: @radix-ui/react-toggle-group@1.1.11 want: 2.1.3
+451 silly placeDep ROOT @radix-ui/react-toggle@1.1.10 OK for: @radix-ui/react-toggle-group@1.1.11 want: 1.1.10
+452 silly placeDep node_modules/@radix-ui/react-toggle-group @radix-ui/react-use-controllable-state@1.2.2 OK for: @radix-ui/react-toggle-group@1.1.11 want: 1.2.2
+453 timing idealTree:node_modules/@radix-ui/react-toggle-group Completed in 2ms
+454 silly placeDep node_modules/@radix-ui/react-toggle @radix-ui/primitive@1.1.3 OK for: @radix-ui/react-toggle@1.1.10 want: 1.1.3
+455 silly placeDep node_modules/@radix-ui/react-toggle @radix-ui/react-primitive@2.1.3 OK for: @radix-ui/react-toggle@1.1.10 want: 2.1.3
+456 silly placeDep node_modules/@radix-ui/react-toggle @radix-ui/react-use-controllable-state@1.2.2 OK for: @radix-ui/react-toggle@1.1.10 want: 1.2.2
+457 timing idealTree:node_modules/@radix-ui/react-toggle Completed in 1ms
+458 timing idealTree:node_modules/@radix-ui/react-use-callback-ref Completed in 0ms
+459 timing idealTree:node_modules/@radix-ui/react-use-controllable-state Completed in 0ms
+460 timing idealTree:node_modules/@radix-ui/react-use-escape-keydown Completed in 0ms
+461 timing idealTree:node_modules/@radix-ui/react-use-layout-effect Completed in 0ms
+462 timing idealTree:node_modules/@radix-ui/react-use-previous Completed in 0ms
+463 timing idealTree:node_modules/@radix-ui/react-use-rect Completed in 0ms
+464 timing idealTree:node_modules/@radix-ui/react-use-size Completed in 0ms
+465 timing idealTree:node_modules/@radix-ui/react-visually-hidden Completed in 0ms
+466 timing idealTree:node_modules/@radix-ui/rect Completed in 0ms
+467 silly placeDep ROOT @types/find-cache-dir@3.2.1 OK for: @storybook/core-common@7.6.20 want: ^3.2.1
+468 silly placeDep node_modules/@storybook/core-common @types/node@18.19.130 OK for: @storybook/core-common@7.6.20 want: ^18.0.0
+469 silly placeDep ROOT @types/node-fetch@2.6.13 OK for: @storybook/core-common@7.6.20 want: ^2.6.4
+470 silly placeDep ROOT @types/pretty-hrtime@1.0.3 OK for: @storybook/core-common@7.6.20 want: ^1.0.0
+471 silly placeDep ROOT esbuild@0.18.20 OK for: @storybook/core-common@7.6.20 want: ^0.18.0
+472 silly placeDep ROOT esbuild-register@3.6.0 OK for: @storybook/core-common@7.6.20 want: ^3.5.0
+473 silly placeDep ROOT file-system-cache@2.3.0 OK for: @storybook/core-common@7.6.20 want: 2.3.0
+474 silly placeDep node_modules/@storybook/core-common find-up@5.0.0 OK for: @storybook/core-common@7.6.20 want: ^5.0.0
+475 silly placeDep node_modules/@storybook/core-common fs-extra@11.3.4 OK for: @storybook/core-common@7.6.20 want: ^11.1.0
+476 silly placeDep node_modules/@storybook/core-common glob@10.5.0 OK for: @storybook/core-common@7.6.20 want: ^10.0.0
+477 silly placeDep ROOT handlebars@4.7.8 OK for: @storybook/core-common@7.6.20 want: ^4.7.7
+478 silly placeDep ROOT lazy-universal-dotenv@4.0.0 OK for: @storybook/core-common@7.6.20 want: ^4.0.0
+479 silly placeDep ROOT node-fetch@2.7.0 OK for: @storybook/core-common@7.6.20 want: ^2.0.0
+480 silly placeDep node_modules/@storybook/core-common pkg-dir@5.0.0 OK for: @storybook/core-common@7.6.20 want: ^5.0.0
+481 silly placeDep ROOT pretty-hrtime@1.0.3 OK for: @storybook/core-common@7.6.20 want: ^1.0.3
+482 silly fetch manifest undici-types@~5.26.4
+483 silly fetch manifest form-data@^4.0.4
+484 silly fetch manifest @esbuild/linux-arm@0.18.20
+485 silly fetch manifest @esbuild/linux-x64@0.18.20
+486 silly fetch manifest @esbuild/sunos-x64@0.18.20
+487 silly fetch manifest @esbuild/win32-x64@0.18.20
+488 silly fetch manifest @esbuild/darwin-x64@0.18.20
+489 silly fetch manifest @esbuild/linux-ia32@0.18.20
+490 silly fetch manifest @esbuild/netbsd-x64@0.18.20
+491 silly fetch manifest @esbuild/win32-ia32@0.18.20
+492 silly fetch manifest @esbuild/android-arm@0.18.20
+493 silly fetch manifest @esbuild/android-x64@0.18.20
+494 silly fetch manifest @esbuild/freebsd-x64@0.18.20
+495 silly fetch manifest @esbuild/linux-arm64@0.18.20
+496 silly fetch manifest @esbuild/linux-ppc64@0.18.20
+497 silly fetch manifest @esbuild/linux-s390x@0.18.20
+498 silly fetch manifest @esbuild/openbsd-x64@0.18.20
+499 silly fetch manifest @esbuild/win32-arm64@0.18.20
+500 silly fetch manifest @esbuild/darwin-arm64@0.18.20
+501 silly fetch manifest @esbuild/android-arm64@0.18.20
+502 silly fetch manifest @esbuild/freebsd-arm64@0.18.20
+503 silly fetch manifest @esbuild/linux-loong64@0.18.20
+504 silly fetch manifest @esbuild/linux-riscv64@0.18.20
+505 silly fetch manifest @esbuild/linux-mips64el@0.18.20
+506 silly fetch manifest ramda@0.29.0
+507 silly fetch manifest fs-extra@11.1.1
+508 silly fetch manifest locate-path@^6.0.0
+509 silly fetch manifest minipass@^7.1.2
+510 silly fetch manifest jackspeak@^3.1.2
+511 silly fetch manifest minimatch@^9.0.4
+512 silly fetch manifest path-scurry@^1.11.1
+513 silly fetch manifest foreground-child@^3.1.0
+514 silly fetch manifest package-json-from-dist@^1.0.0
+515 silly fetch manifest source-map@^0.6.1
+516 silly fetch manifest wordwrap@^1.0.0
+517 silly fetch manifest uglify-js@^3.1.4
+518 silly fetch manifest app-root-dir@^1.0.2
+519 silly fetch manifest dotenv@^16.0.0
+520 silly fetch manifest dotenv-expand@^10.0.0
+521 silly fetch manifest whatwg-url@^5.0.0
+522 http fetch GET 200 https://registry.npmjs.org/undici-types 26ms (cache hit)
+523 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-x64 26ms (cache hit)
+524 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-ia32 26ms (cache hit)
+525 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-x64 26ms (cache hit)
+526 http fetch GET 200 https://registry.npmjs.org/form-data 28ms (cache hit)
+527 http fetch GET 200 https://registry.npmjs.org/@esbuild%2ffreebsd-x64 26ms (cache hit)
+528 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fsunos-x64 27ms (cache hit)
+529 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fdarwin-x64 27ms (cache hit)
+530 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fnetbsd-x64 28ms (cache hit)
+531 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fandroid-arm 27ms (cache hit)
+532 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fandroid-x64 27ms (cache hit)
+533 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-s390x 26ms (cache hit)
+534 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-ppc64 27ms (cache hit)
+535 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fdarwin-arm64 26ms (cache hit)
+536 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fopenbsd-x64 27ms (cache hit)
+537 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-arm64 27ms (cache hit)
+538 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-mips64el 26ms (cache hit)
+539 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-loong64 27ms (cache hit)
+540 http fetch GET 200 https://registry.npmjs.org/package-json-from-dist 26ms (cache hit)
+541 http fetch GET 200 https://registry.npmjs.org/minipass 27ms (cache hit)
+542 http fetch GET 200 https://registry.npmjs.org/@esbuild%2ffreebsd-arm64 28ms (cache hit)
+543 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fandroid-arm64 29ms (cache hit)
+544 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-riscv64 28ms (cache hit)
+545 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-arm64 31ms (cache hit)
+546 http fetch GET 200 https://registry.npmjs.org/wordwrap 27ms (cache hit)
+547 http fetch GET 200 https://registry.npmjs.org/ramda 29ms (cache hit)
+548 http fetch GET 200 https://registry.npmjs.org/jackspeak 29ms (cache hit)
+549 http fetch GET 200 https://registry.npmjs.org/locate-path 30ms (cache hit)
+550 http fetch GET 200 https://registry.npmjs.org/path-scurry 29ms (cache hit)
+551 http fetch GET 200 https://registry.npmjs.org/app-root-dir 30ms (cache hit)
+552 http fetch GET 200 https://registry.npmjs.org/foreground-child 30ms (cache hit)
+553 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-arm 36ms (cache hit)
+554 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-ia32 35ms (cache hit)
+555 http fetch GET 200 https://registry.npmjs.org/source-map 31ms (cache hit)
+556 http fetch GET 200 https://registry.npmjs.org/uglify-js 32ms (cache hit)
+557 http fetch GET 200 https://registry.npmjs.org/minimatch 34ms (cache hit)
+558 http fetch GET 200 https://registry.npmjs.org/dotenv-expand 33ms (cache hit)
+559 http fetch GET 200 https://registry.npmjs.org/whatwg-url 32ms (cache hit)
+560 http fetch GET 200 https://registry.npmjs.org/dotenv 34ms (cache hit)
+561 timing idealTree:node_modules/@storybook/core-common Completed in 45ms
+562 timing idealTree:node_modules/@storybook/core-events Completed in 0ms
+563 silly placeDep node_modules/@storybook/csf type-fest@2.19.0 OK for: @storybook/csf@0.1.13 want: ^2.19.0
+564 timing idealTree:node_modules/@storybook/csf Completed in 1ms
+565 silly placeDep ROOT unplugin@1.16.1 OK for: @storybook/csf-plugin@7.6.20 want: ^1.3.1
+566 silly fetch manifest webpack-virtual-modules@^0.6.2
+567 http fetch GET 200 https://registry.npmjs.org/webpack-virtual-modules 88ms (cache miss)
+568 timing idealTree:node_modules/@storybook/csf-plugin Completed in 89ms
+569 silly placeDep node_modules/@storybook/csf-tools fs-extra@11.3.4 OK for: @storybook/csf-tools@7.6.20 want: ^11.1.0
+570 silly placeDep ROOT recast@0.23.11 OK for: @storybook/csf-tools@7.6.20 want: ^0.23.1
+571 silly fetch manifest ast-types@^0.16.1
+572 silly fetch manifest source-map@~0.6.1
+573 http fetch GET 200 https://registry.npmjs.org/ast-types 3ms (cache hit)
+574 timing idealTree:node_modules/@storybook/csf-tools Completed in 4ms
+575 silly placeDep ROOT @types/doctrine@0.0.3 OK for: @storybook/docs-tools@7.6.20 want: ^0.0.3
+576 silly placeDep ROOT assert@2.1.0 OK for: @storybook/docs-tools@7.6.20 want: ^2.1.0
+577 silly fetch manifest util@^0.12.5
+578 silly fetch manifest is-nan@^1.3.2
+579 silly fetch manifest object-is@^1.1.5
+580 http fetch GET 200 https://registry.npmjs.org/util 4ms (cache hit)
+581 http fetch GET 200 https://registry.npmjs.org/is-nan 101ms (cache miss)
+582 http fetch GET 200 https://registry.npmjs.org/object-is 267ms (cache miss)
+583 timing idealTree:node_modules/@storybook/docs-tools Completed in 269ms
+584 timing idealTree:node_modules/@storybook/global Completed in 0ms
+585 silly placeDep ROOT @storybook/router@7.6.20 OK for: @storybook/manager-api@7.6.20 want: 7.6.20
+586 silly placeDep ROOT store2@2.14.4 OK for: @storybook/manager-api@7.6.20 want: ^2.14.2
+587 timing idealTree:node_modules/@storybook/manager-api Completed in 1ms
+588 timing idealTree:node_modules/@storybook/mdx2-csf Completed in 0ms
+589 timing idealTree:node_modules/@storybook/node-logger Completed in 0ms
+590 timing idealTree:node_modules/@storybook/postinstall Completed in 0ms
+591 silly placeDep ROOT synchronous-promise@2.0.17 OK for: @storybook/preview-api@7.6.20 want: ^2.0.15
+592 timing idealTree:node_modules/@storybook/preview-api Completed in 0ms
+593 timing idealTree:node_modules/@storybook/react-dom-shim Completed in 0ms
+594 silly placeDep ROOT @storybook/builder-webpack5@7.6.20 OK for: @storybook/react-webpack5@7.6.20 want: 7.6.20
+595 silly placeDep ROOT @storybook/preset-react-webpack@7.6.20 OK for: @storybook/react-webpack5@7.6.20 want: 7.6.20
+596 silly placeDep ROOT @storybook/react@7.6.20 OK for: @storybook/react-webpack5@7.6.20 want: 7.6.20
+597 silly placeDep node_modules/@storybook/react-webpack5 @types/node@18.19.130 OK for: @storybook/react-webpack5@7.6.20 want: ^18.0.0
+598 silly fetch manifest url@^0.11.0
+599 silly fetch manifest util@^0.12.4
+600 silly fetch manifest process@^0.11.10
+601 silly fetch manifest @swc/core@^1.3.82
+602 silly fetch manifest swc-loader@^0.2.3
+603 silly fetch manifest babel-loader@^9.0.0
+604 silly fetch manifest magic-string@^0.30.5
+605 silly fetch manifest browser-assert@^1.2.1
+606 silly fetch manifest es-module-lexer@^1.4.1
+607 silly fetch manifest path-browserify@^1.0.1
+608 silly fetch manifest @storybook/preview@7.6.20
+609 silly fetch manifest constants-browserify@^1.0.0
+610 silly fetch manifest webpack-dev-middleware@^6.1.1
+611 silly fetch manifest webpack-hot-middleware@^2.25.1
+612 silly fetch manifest @storybook/core-webpack@7.6.20
+613 silly fetch manifest webpack-virtual-modules@^0.5.0
+614 silly fetch manifest fork-ts-checker-webpack-plugin@^8.0.0
+615 silly fetch manifest react-docgen@^7.0.0
+616 silly fetch manifest react-refresh@^0.14.0
+617 silly fetch manifest @babel/preset-flow@^7.22.15
+618 silly fetch manifest babel-plugin-add-react-displayname@^0.0.5
+619 silly fetch manifest @storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0
+620 silly fetch manifest acorn@^7.4.1
+621 silly fetch manifest html-tags@^3.1.0
+622 silly fetch manifest type-fest@~2.19
+623 silly fetch manifest @types/estree@^0.0.51
+624 silly fetch manifest @types/escodegen@^0.0.6
+625 silly fetch manifest @storybook/core-client@7.6.20
+626 silly fetch manifest react-element-to-jsx-string@^15.0.0
+627 http fetch GET 200 https://registry.npmjs.org/process 9ms (cache hit)
+628 http fetch GET 200 https://registry.npmjs.org/@babel%2fpreset-flow 7ms (cache hit)
+629 http fetch GET 200 https://registry.npmjs.org/browser-assert 9ms (cache hit)
+630 http fetch GET 200 https://registry.npmjs.org/acorn 8ms (cache hit)
+631 http fetch GET 200 https://registry.npmjs.org/url 99ms (cache miss)
+632 http fetch GET 200 https://registry.npmjs.org/path-browserify 142ms (cache miss)
+633 http fetch GET 200 https://registry.npmjs.org/swc-loader 143ms (cache miss)
+634 http fetch GET 200 https://registry.npmjs.org/babel-loader 173ms (cache miss)
+635 http fetch GET 200 https://registry.npmjs.org/webpack-hot-middleware 337ms (cache miss)
+636 http fetch GET 200 https://registry.npmjs.org/webpack-dev-middleware 358ms (cache miss)
+637 http fetch GET 200 https://registry.npmjs.org/es-module-lexer 425ms (cache miss)
+638 http fetch GET 200 https://registry.npmjs.org/@types%2festree 563ms (cache miss)
+639 http fetch GET 200 https://registry.npmjs.org/magic-string 613ms (cache miss)
+640 http fetch GET 200 https://registry.npmjs.org/constants-browserify 627ms (cache miss)
+641 http fetch GET 200 https://registry.npmjs.org/babel-plugin-add-react-displayname 661ms (cache miss)
+642 http fetch GET 200 https://registry.npmjs.org/html-tags 700ms (cache miss)
+643 http fetch GET 200 https://registry.npmjs.org/fork-ts-checker-webpack-plugin 813ms (cache miss)
+644 http fetch GET 200 https://registry.npmjs.org/react-element-to-jsx-string 844ms (cache miss)
+645 http fetch GET 200 https://registry.npmjs.org/@types%2fescodegen 1333ms (cache miss)
+646 http fetch GET 200 https://registry.npmjs.org/@storybook%2freact-docgen-typescript-plugin 1462ms (cache miss)
+647 http fetch GET 200 https://registry.npmjs.org/react-refresh 1468ms (cache miss)
+648 http fetch GET 200 https://registry.npmjs.org/react-docgen 1608ms (cache miss)
+649 http fetch GET 200 https://registry.npmjs.org/@storybook%2fcore-client 1872ms (cache miss)
+650 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore 1877ms (cache miss)
+651 http fetch GET 200 https://registry.npmjs.org/@storybook%2fpreview 1976ms (cache miss)
+652 http fetch GET 200 https://registry.npmjs.org/@storybook%2fcore-webpack 2799ms (cache miss)
+653 timing idealTree:node_modules/@storybook/react-webpack5 Completed in 2808ms
+654 silly placeDep ROOT @storybook/core-webpack@7.6.20 OK for: @storybook/builder-webpack5@7.6.20 want: 7.6.20
+655 silly placeDep ROOT @storybook/preview@7.6.20 OK for: @storybook/builder-webpack5@7.6.20 want: 7.6.20
+656 silly placeDep ROOT @swc/core@1.15.18 OK for: @storybook/builder-webpack5@7.6.20 want: ^1.3.82
+657 silly placeDep node_modules/@storybook/builder-webpack5 @types/node@18.19.130 OK for: @storybook/builder-webpack5@7.6.20 want: ^18.0.0
+658 silly placeDep node_modules/@storybook/builder-webpack5 babel-loader@9.2.1 OK for: @storybook/builder-webpack5@7.6.20 want: ^9.0.0
+659 silly placeDep ROOT browser-assert@1.2.1 OK for: @storybook/builder-webpack5@7.6.20 want: ^1.2.1
+660 silly placeDep ROOT constants-browserify@1.0.0 OK for: @storybook/builder-webpack5@7.6.20 want: ^1.0.0
+661 silly placeDep node_modules/@storybook/builder-webpack5 es-module-lexer@1.7.0 OK for: @storybook/builder-webpack5@7.6.20 want: ^1.4.1
+662 silly placeDep node_modules/@storybook/builder-webpack5 fork-ts-checker-webpack-plugin@8.0.0 OK for: @storybook/builder-webpack5@7.6.20 want: ^8.0.0
+663 silly placeDep node_modules/@storybook/builder-webpack5 fs-extra@11.3.4 OK for: @storybook/builder-webpack5@7.6.20 want: ^11.1.0
+664 silly placeDep node_modules/@storybook/builder-webpack5 magic-string@0.30.21 OK for: @storybook/builder-webpack5@7.6.20 want: ^0.30.5
+665 silly placeDep ROOT path-browserify@1.0.1 OK for: @storybook/builder-webpack5@7.6.20 want: ^1.0.1
+666 silly placeDep ROOT process@0.11.10 OK for: @storybook/builder-webpack5@7.6.20 want: ^0.11.10
+667 silly placeDep ROOT swc-loader@0.2.7 OK for: @storybook/builder-webpack5@7.6.20 want: ^0.2.3
+668 silly placeDep ROOT url@0.11.4 OK for: @storybook/builder-webpack5@7.6.20 want: ^0.11.0
+669 silly placeDep ROOT util@0.12.5 OK for: @storybook/builder-webpack5@7.6.20 want: ^0.12.4
+670 silly placeDep node_modules/@storybook/builder-webpack5 webpack-dev-middleware@6.1.3 OK for: @storybook/builder-webpack5@7.6.20 want: ^6.1.1
+671 silly placeDep ROOT webpack-hot-middleware@2.26.1 OK for: @storybook/builder-webpack5@7.6.20 want: ^2.25.1
+672 silly placeDep ROOT webpack-virtual-modules@0.5.0 OK for: @storybook/builder-webpack5@7.6.20 want: ^0.5.0
+673 silly fetch manifest @swc/counter@^0.1.3
+674 silly fetch manifest @swc/types@^0.1.25
+675 silly fetch manifest @swc/core-darwin-x64@1.15.18
+676 silly fetch manifest @swc/core-win32-x64-msvc@1.15.18
+677 silly fetch manifest @swc/core-linux-x64-gnu@1.15.18
+678 silly fetch manifest @swc/core-linux-x64-musl@1.15.18
+679 silly fetch manifest @swc/core-win32-ia32-msvc@1.15.18
+680 silly fetch manifest @swc/core-linux-arm-gnueabihf@1.15.18
+681 silly fetch manifest @swc/core-darwin-arm64@1.15.18
+682 silly fetch manifest @swc/core-linux-arm64-gnu@1.15.18
+683 silly fetch manifest @swc/core-linux-arm64-musl@1.15.18
+684 silly fetch manifest @swc/core-win32-arm64-msvc@1.15.18
+685 silly fetch manifest find-cache-dir@^4.0.0
+686 silly fetch manifest fs-extra@^10.0.0
+687 silly fetch manifest schema-utils@^3.1.1
+688 silly fetch manifest node-abort-controller@^3.0.1
+689 silly fetch manifest punycode@^1.4.1
+690 silly fetch manifest is-arguments@^1.0.4
+691 http fetch GET 200 https://registry.npmjs.org/is-arguments 8ms (cache hit)
+692 http fetch GET 200 https://registry.npmjs.org/find-cache-dir 11ms (cache hit)
+693 http fetch GET 200 https://registry.npmjs.org/@swc%2fcounter 77ms (cache miss)
+694 http fetch GET 200 https://registry.npmjs.org/@swc%2ftypes 84ms (cache miss)
+695 http fetch GET 200 https://registry.npmjs.org/node-abort-controller 131ms (cache miss)
+696 http fetch GET 200 https://registry.npmjs.org/punycode 186ms (cache miss)
+697 http fetch GET 200 https://registry.npmjs.org/schema-utils 191ms (cache miss)
+698 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore-win32-x64-msvc 1174ms (cache miss)
+699 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore-linux-arm64-gnu 1196ms (cache miss)
+700 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore-darwin-x64 1351ms (cache miss)
+701 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore-linux-x64-musl 1404ms (cache miss)
+702 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore-win32-arm64-msvc 1437ms (cache miss)
+703 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore-linux-arm64-musl 1464ms (cache miss)
+704 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore-linux-x64-gnu 1627ms (cache miss)
+705 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore-darwin-arm64 1698ms (cache miss)
+706 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore-linux-arm-gnueabihf 1758ms (cache miss)
+707 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore-win32-ia32-msvc 2157ms (cache miss)
+708 timing idealTree:node_modules/@storybook/builder-webpack5 Completed in 2166ms
+709 silly placeDep node_modules/@storybook/core-webpack @types/node@18.19.130 OK for: @storybook/core-webpack@7.6.20 want: ^18.0.0
+710 timing idealTree:node_modules/@storybook/core-webpack Completed in 1ms
+711 silly placeDep ROOT @babel/preset-flow@7.27.1 OK for: @storybook/preset-react-webpack@7.6.20 want: ^7.22.15
+712 silly placeDep ROOT @storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0 OK for: @storybook/preset-react-webpack@7.6.20 want: 1.0.6--canary.9.0c3f3b7.0
+713 silly placeDep node_modules/@storybook/preset-react-webpack @types/node@18.19.130 OK for: @storybook/preset-react-webpack@7.6.20 want: ^18.0.0
+714 silly placeDep ROOT babel-plugin-add-react-displayname@0.0.5 OK for: @storybook/preset-react-webpack@7.6.20 want: ^0.0.5
+715 silly placeDep node_modules/@storybook/preset-react-webpack fs-extra@11.3.4 OK for: @storybook/preset-react-webpack@7.6.20 want: ^11.1.0
+716 silly placeDep node_modules/@storybook/preset-react-webpack magic-string@0.30.21 OK for: @storybook/preset-react-webpack@7.6.20 want: ^0.30.5
+717 silly placeDep ROOT react-docgen@7.1.1 OK for: @storybook/preset-react-webpack@7.6.20 want: ^7.0.0
+718 silly placeDep node_modules/@storybook/preset-react-webpack react-refresh@0.14.2 OK for: @storybook/preset-react-webpack@7.6.20 want: ^0.14.0
+719 silly fetch manifest endent@^2.0.1
+720 silly fetch manifest react-docgen-typescript@^2.2.2
+721 silly fetch manifest strip-indent@^4.0.0
+722 silly fetch manifest @types/resolve@^1.20.2
+723 silly fetch manifest @types/doctrine@^0.0.9
+724 http fetch GET 200 https://registry.npmjs.org/strip-indent 75ms (cache miss)
+725 http fetch GET 200 https://registry.npmjs.org/@types%2fresolve 114ms (cache miss)
+726 http fetch GET 200 https://registry.npmjs.org/react-docgen-typescript 138ms (cache miss)
+727 http fetch GET 200 https://registry.npmjs.org/endent 654ms (cache miss)
+728 timing idealTree:node_modules/@storybook/preset-react-webpack Completed in 657ms
+729 timing idealTree:node_modules/@babel/preset-flow Completed in 0ms
+730 timing idealTree:node_modules/@storybook/preview Completed in 0ms
+731 silly placeDep ROOT @storybook/core-client@7.6.20 OK for: @storybook/react@7.6.20 want: 7.6.20
+732 silly placeDep ROOT @types/escodegen@0.0.6 OK for: @storybook/react@7.6.20 want: ^0.0.6
+733 silly placeDep node_modules/@storybook/react @types/estree@0.0.51 OK for: @storybook/react@7.6.20 want: ^0.0.51
+734 silly placeDep node_modules/@storybook/react @types/node@18.19.130 OK for: @storybook/react@7.6.20 want: ^18.0.0
+735 silly placeDep node_modules/@storybook/react acorn@7.4.1 OK for: @storybook/react@7.6.20 want: ^7.4.1
+736 silly placeDep ROOT html-tags@3.3.1 OK for: @storybook/react@7.6.20 want: ^3.1.0
+737 silly placeDep ROOT react-element-to-jsx-string@15.0.0 OK for: @storybook/react@7.6.20 want: ^15.0.0
+738 silly placeDep node_modules/@storybook/react type-fest@2.19.0 OK for: @storybook/react@7.6.20 want: ~2.19
+739 silly fetch manifest react-is@18.1.0
+740 silly fetch manifest is-plain-object@5.0.0
+741 silly fetch manifest @base2/pretty-print-object@1.0.1
+742 http fetch GET 200 https://registry.npmjs.org/is-plain-object 2ms (cache hit)
+743 http fetch GET 200 https://registry.npmjs.org/@base2%2fpretty-print-object 543ms (cache miss)
+744 http fetch GET 200 https://registry.npmjs.org/react-is 1596ms (cache miss)
+745 timing idealTree:node_modules/@storybook/react Completed in 1604ms
+746 timing idealTree:node_modules/@storybook/core-client Completed in 0ms
+747 silly placeDep ROOT endent@2.1.0 OK for: @storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0 want: ^2.0.1
+748 silly placeDep ROOT react-docgen-typescript@2.4.0 OK for: @storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0 want: ^2.2.2
+749 silly fetch manifest fast-json-parse@^1.0.3
+750 silly fetch manifest objectorarray@^1.0.5
+751 http fetch GET 200 https://registry.npmjs.org/fast-json-parse 271ms (cache miss)
+752 http fetch GET 200 https://registry.npmjs.org/objectorarray 659ms (cache miss)
+753 timing idealTree:node_modules/@storybook/react-docgen-typescript-plugin Completed in 661ms
+754 timing idealTree:node_modules/@storybook/router Completed in 0ms
+755 silly placeDep ROOT @emotion/use-insertion-effect-with-fallbacks@1.2.0 OK for: @storybook/theming@7.6.20 want: ^1.0.0
+756 timing idealTree:node_modules/@storybook/theming Completed in 1ms
+757 timing idealTree:node_modules/@emotion/use-insertion-effect-with-fallbacks Completed in 0ms
+758 timing idealTree:node_modules/@storybook/types Completed in 0ms
+759 silly placeDep ROOT @swc/core-darwin-arm64@1.15.18 OK for: @swc/core@1.15.18 want: 1.15.18
+760 silly placeDep ROOT @swc/core-darwin-x64@1.15.18 OK for: @swc/core@1.15.18 want: 1.15.18
+761 silly placeDep ROOT @swc/core-linux-arm-gnueabihf@1.15.18 OK for: @swc/core@1.15.18 want: 1.15.18
+762 silly placeDep ROOT @swc/core-linux-arm64-gnu@1.15.18 OK for: @swc/core@1.15.18 want: 1.15.18
+763 silly placeDep ROOT @swc/core-linux-arm64-musl@1.15.18 OK for: @swc/core@1.15.18 want: 1.15.18
+764 silly placeDep ROOT @swc/core-linux-x64-gnu@1.15.18 OK for: @swc/core@1.15.18 want: 1.15.18
+765 silly placeDep ROOT @swc/core-linux-x64-musl@1.15.18 OK for: @swc/core@1.15.18 want: 1.15.18
+766 silly placeDep ROOT @swc/core-win32-arm64-msvc@1.15.18 OK for: @swc/core@1.15.18 want: 1.15.18
+767 silly placeDep ROOT @swc/core-win32-ia32-msvc@1.15.18 OK for: @swc/core@1.15.18 want: 1.15.18
+768 silly placeDep ROOT @swc/core-win32-x64-msvc@1.15.18 OK for: @swc/core@1.15.18 want: 1.15.18
+769 silly placeDep ROOT @swc/counter@0.1.3 OK for: @swc/core@1.15.18 want: ^0.1.3
+770 silly placeDep ROOT @swc/types@0.1.25 OK for: @swc/core@1.15.18 want: ^0.1.25
+771 timing idealTree:node_modules/@swc/core Completed in 4ms
+772 timing idealTree:node_modules/@swc/core-darwin-arm64 Completed in 0ms
+773 timing idealTree:node_modules/@swc/core-darwin-x64 Completed in 0ms
+774 timing idealTree:node_modules/@swc/core-linux-arm-gnueabihf Completed in 0ms
+775 timing idealTree:node_modules/@swc/core-linux-arm64-gnu Completed in 0ms
+776 timing idealTree:node_modules/@swc/core-linux-arm64-musl Completed in 0ms
+777 timing idealTree:node_modules/@swc/core-linux-x64-gnu Completed in 0ms
+778 timing idealTree:node_modules/@swc/core-linux-x64-musl Completed in 0ms
+779 timing idealTree:node_modules/@swc/core-win32-arm64-msvc Completed in 0ms
+780 timing idealTree:node_modules/@swc/core-win32-ia32-msvc Completed in 0ms
+781 timing idealTree:node_modules/@swc/core-win32-x64-msvc Completed in 0ms
+782 timing idealTree:node_modules/@swc/counter Completed in 0ms
+783 timing idealTree:node_modules/@swc/types Completed in 0ms
+784 timing idealTree:node_modules/@types/doctrine Completed in 0ms
+785 timing idealTree:node_modules/@types/escodegen Completed in 0ms
+786 timing idealTree:node_modules/@types/find-cache-dir Completed in 0ms
+787 timing idealTree:node_modules/@types/lodash Completed in 0ms
+788 timing idealTree:node_modules/@types/mdx Completed in 0ms
+789 silly placeDep node_modules/@types/node-fetch form-data@4.0.5 OK for: @types/node-fetch@2.6.13 want: ^4.0.4
+790 timing idealTree:node_modules/@types/node-fetch Completed in 0ms
+791 timing idealTree:node_modules/@types/pretty-hrtime Completed in 0ms
+792 timing idealTree:node_modules/@types/uuid Completed in 0ms
+793 timing idealTree:node_modules/aria-hidden Completed in 0ms
+794 silly placeDep ROOT is-nan@1.3.2 OK for: assert@2.1.0 want: ^1.3.2
+795 silly placeDep ROOT object-is@1.1.6 OK for: assert@2.1.0 want: ^1.1.5
+796 timing idealTree:node_modules/assert Completed in 1ms
+797 timing idealTree:node_modules/babel-plugin-add-react-displayname Completed in 0ms
+798 timing idealTree:node_modules/browser-assert Completed in 0ms
+799 timing idealTree:node_modules/constants-browserify Completed in 0ms
+800 silly placeDep ROOT fast-json-parse@1.0.3 OK for: endent@2.1.0 want: ^1.0.3
+801 silly placeDep ROOT objectorarray@1.0.5 OK for: endent@2.1.0 want: ^1.0.5
+802 timing idealTree:node_modules/endent Completed in 1ms
+803 silly placeDep ROOT @esbuild/android-arm@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+804 silly placeDep ROOT @esbuild/android-arm64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+805 silly placeDep ROOT @esbuild/android-x64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+806 silly placeDep ROOT @esbuild/darwin-arm64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+807 silly placeDep ROOT @esbuild/darwin-x64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+808 silly placeDep ROOT @esbuild/freebsd-arm64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+809 silly placeDep ROOT @esbuild/freebsd-x64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+810 silly placeDep ROOT @esbuild/linux-arm@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+811 silly placeDep ROOT @esbuild/linux-arm64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+812 silly placeDep ROOT @esbuild/linux-ia32@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+813 silly placeDep ROOT @esbuild/linux-loong64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+814 silly placeDep ROOT @esbuild/linux-mips64el@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+815 silly placeDep ROOT @esbuild/linux-ppc64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+816 silly placeDep ROOT @esbuild/linux-riscv64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+817 silly placeDep ROOT @esbuild/linux-s390x@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+818 silly placeDep ROOT @esbuild/linux-x64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+819 silly placeDep ROOT @esbuild/netbsd-x64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+820 silly placeDep ROOT @esbuild/openbsd-x64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+821 silly placeDep ROOT @esbuild/sunos-x64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+822 silly placeDep ROOT @esbuild/win32-arm64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+823 silly placeDep ROOT @esbuild/win32-ia32@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+824 silly placeDep ROOT @esbuild/win32-x64@0.18.20 OK for: esbuild@0.18.20 want: 0.18.20
+825 timing idealTree:node_modules/esbuild Completed in 6ms
+826 timing idealTree:node_modules/@esbuild/android-arm Completed in 0ms
+827 timing idealTree:node_modules/@esbuild/android-arm64 Completed in 0ms
+828 timing idealTree:node_modules/@esbuild/android-x64 Completed in 0ms
+829 timing idealTree:node_modules/@esbuild/darwin-arm64 Completed in 0ms
+830 timing idealTree:node_modules/@esbuild/darwin-x64 Completed in 0ms
+831 timing idealTree:node_modules/@esbuild/freebsd-arm64 Completed in 0ms
+832 timing idealTree:node_modules/@esbuild/freebsd-x64 Completed in 0ms
+833 timing idealTree:node_modules/@esbuild/linux-arm Completed in 0ms
+834 timing idealTree:node_modules/@esbuild/linux-arm64 Completed in 0ms
+835 timing idealTree:node_modules/@esbuild/linux-ia32 Completed in 0ms
+836 timing idealTree:node_modules/@esbuild/linux-loong64 Completed in 0ms
+837 timing idealTree:node_modules/@esbuild/linux-mips64el Completed in 1ms
+838 timing idealTree:node_modules/@esbuild/linux-ppc64 Completed in 0ms
+839 timing idealTree:node_modules/@esbuild/linux-riscv64 Completed in 0ms
+840 timing idealTree:node_modules/@esbuild/linux-s390x Completed in 0ms
+841 timing idealTree:node_modules/@esbuild/linux-x64 Completed in 0ms
+842 timing idealTree:node_modules/@esbuild/netbsd-x64 Completed in 0ms
+843 timing idealTree:node_modules/@esbuild/openbsd-x64 Completed in 0ms
+844 timing idealTree:node_modules/@esbuild/sunos-x64 Completed in 0ms
+845 timing idealTree:node_modules/@esbuild/win32-arm64 Completed in 0ms
+846 timing idealTree:node_modules/@esbuild/win32-ia32 Completed in 0ms
+847 timing idealTree:node_modules/@esbuild/win32-x64 Completed in 0ms
+848 timing idealTree:node_modules/esbuild-register Completed in 0ms
+849 timing idealTree:node_modules/fast-json-parse Completed in 0ms
+850 silly placeDep node_modules/file-system-cache fs-extra@11.1.1 OK for: file-system-cache@2.3.0 want: 11.1.1
+851 silly placeDep ROOT ramda@0.29.0 OK for: file-system-cache@2.3.0 want: 0.29.0
+852 timing idealTree:node_modules/file-system-cache Completed in 1ms
+853 silly placeDep node_modules/handlebars source-map@0.6.1 OK for: handlebars@4.7.8 want: ^0.6.1
+854 silly placeDep ROOT uglify-js@3.19.3 OK for: handlebars@4.7.8 want: ^3.1.4
+855 silly placeDep ROOT wordwrap@1.0.0 OK for: handlebars@4.7.8 want: ^1.0.0
+856 timing idealTree:node_modules/handlebars Completed in 1ms
+857 timing idealTree:node_modules/html-tags Completed in 0ms
+858 timing idealTree:node_modules/is-nan Completed in 0ms
+859 silly placeDep ROOT app-root-dir@1.0.2 OK for: lazy-universal-dotenv@4.0.0 want: ^1.0.2
+860 silly placeDep node_modules/lazy-universal-dotenv dotenv@16.6.1 OK for: lazy-universal-dotenv@4.0.0 want: ^16.0.0
+861 silly placeDep node_modules/lazy-universal-dotenv dotenv-expand@10.0.0 OK for: lazy-universal-dotenv@4.0.0 want: ^10.0.0
+862 timing idealTree:node_modules/lazy-universal-dotenv Completed in 0ms
+863 timing idealTree:node_modules/app-root-dir Completed in 0ms
+864 timing idealTree:node_modules/markdown-to-jsx Completed in 0ms
+865 silly placeDep ROOT map-or-similar@1.5.0 OK for: memoizerific@1.11.3 want: ^1.5.0
+866 timing idealTree:node_modules/memoizerific Completed in 1ms
+867 timing idealTree:node_modules/map-or-similar Completed in 0ms
+868 silly placeDep node_modules/node-fetch whatwg-url@5.0.0 OK for: node-fetch@2.7.0 want: ^5.0.0
+869 silly fetch manifest tr46@~0.0.3
+870 silly fetch manifest webidl-conversions@^3.0.0
+871 http fetch GET 200 https://registry.npmjs.org/tr46 2ms (cache hit)
+872 http fetch GET 200 https://registry.npmjs.org/webidl-conversions 3ms (cache hit)
+873 timing idealTree:node_modules/node-fetch Completed in 3ms
+874 timing idealTree:node_modules/object-is Completed in 0ms
+875 timing idealTree:node_modules/objectorarray Completed in 0ms
+876 timing idealTree:node_modules/path-browserify Completed in 0ms
+877 timing idealTree:node_modules/polished Completed in 0ms
+878 timing idealTree:node_modules/pretty-hrtime Completed in 0ms
+879 timing idealTree:node_modules/process Completed in 0ms
+880 timing idealTree:node_modules/ramda Completed in 0ms
+881 timing idealTree:node_modules/react-colorful Completed in 0ms
+882 silly placeDep node_modules/react-docgen @types/doctrine@0.0.9 OK for: react-docgen@7.1.1 want: ^0.0.9
+883 silly placeDep node_modules/react-docgen @types/resolve@1.20.6 OK for: react-docgen@7.1.1 want: ^1.20.2
+884 silly placeDep node_modules/react-docgen strip-indent@4.1.1 OK for: react-docgen@7.1.1 want: ^4.0.0
+885 timing idealTree:node_modules/react-docgen Completed in 0ms
+886 timing idealTree:node_modules/react-docgen-typescript Completed in 0ms
+887 silly placeDep ROOT @base2/pretty-print-object@1.0.1 OK for: react-element-to-jsx-string@15.0.0 want: 1.0.1
+888 silly placeDep ROOT is-plain-object@5.0.0 OK for: react-element-to-jsx-string@15.0.0 want: 5.0.0
+889 silly placeDep node_modules/react-element-to-jsx-string react-is@18.1.0 OK for: react-element-to-jsx-string@15.0.0 want: 18.1.0
+890 timing idealTree:node_modules/react-element-to-jsx-string Completed in 1ms
+891 timing idealTree:node_modules/@base2/pretty-print-object Completed in 0ms
+892 timing idealTree:node_modules/is-plain-object Completed in 0ms
+893 silly placeDep ROOT react-remove-scroll-bar@2.3.8 OK for: react-remove-scroll@2.5.5 want: ^2.3.3
+894 silly placeDep ROOT react-style-singleton@2.2.3 OK for: react-remove-scroll@2.5.5 want: ^2.2.1
+895 silly placeDep ROOT use-callback-ref@1.3.3 OK for: react-remove-scroll@2.5.5 want: ^1.3.0
+896 silly placeDep ROOT use-sidecar@1.1.3 OK for: react-remove-scroll@2.5.5 want: ^1.1.2
+897 silly fetch manifest get-nonce@^1.0.0
+898 silly fetch manifest detect-node-es@^1.1.0
+899 http fetch GET 200 https://registry.npmjs.org/detect-node-es 339ms (cache miss)
+900 http fetch GET 200 https://registry.npmjs.org/get-nonce 726ms (cache miss)
+901 timing idealTree:node_modules/react-remove-scroll Completed in 727ms
+902 timing idealTree:node_modules/react-remove-scroll-bar Completed in 0ms
+903 silly placeDep ROOT get-nonce@1.0.1 OK for: react-style-singleton@2.2.3 want: ^1.0.0
+904 timing idealTree:node_modules/react-style-singleton Completed in 1ms
+905 timing idealTree:node_modules/get-nonce Completed in 0ms
+906 silly placeDep ROOT ast-types@0.16.1 OK for: recast@0.23.11 want: ^0.16.1
+907 silly placeDep node_modules/recast source-map@0.6.1 OK for: recast@0.23.11 want: ~0.6.1
+908 timing idealTree:node_modules/recast Completed in 0ms
+909 timing idealTree:node_modules/ast-types Completed in 0ms
+910 silly placeDep ROOT extend@3.0.2 OK for: remark-external-links@8.0.0 want: ^3.0.0
+911 silly placeDep ROOT is-absolute-url@3.0.3 OK for: remark-external-links@8.0.0 want: ^3.0.0
+912 silly placeDep ROOT mdast-util-definitions@4.0.0 OK for: remark-external-links@8.0.0 want: ^4.0.0
+913 silly placeDep ROOT space-separated-tokens@1.1.5 OK for: remark-external-links@8.0.0 want: ^1.0.0
+914 silly placeDep ROOT unist-util-visit@2.0.3 OK for: remark-external-links@8.0.0 want: ^2.0.0
+915 silly fetch manifest @types/unist@^2.0.0
+916 silly fetch manifest unist-util-is@^4.0.0
+917 silly fetch manifest unist-util-visit-parents@^3.0.0
+918 http fetch GET 200 https://registry.npmjs.org/@types%2funist 76ms (cache miss)
+919 http fetch GET 200 https://registry.npmjs.org/unist-util-visit-parents 115ms (cache miss)
+920 http fetch GET 200 https://registry.npmjs.org/unist-util-is 298ms (cache miss)
+921 timing idealTree:node_modules/remark-external-links Completed in 300ms
+922 timing idealTree:node_modules/extend Completed in 0ms
+923 timing idealTree:node_modules/is-absolute-url Completed in 0ms
+924 timing idealTree:node_modules/mdast-util-definitions Completed in 0ms
+925 silly placeDep ROOT github-slugger@1.5.0 OK for: remark-slug@6.1.0 want: ^1.0.0
+926 silly placeDep ROOT mdast-util-to-string@1.1.0 OK for: remark-slug@6.1.0 want: ^1.0.0
+927 timing idealTree:node_modules/remark-slug Completed in 1ms
+928 timing idealTree:node_modules/github-slugger Completed in 0ms
+929 timing idealTree:node_modules/mdast-util-to-string Completed in 0ms
+930 timing idealTree:node_modules/space-separated-tokens Completed in 0ms
+931 timing idealTree:node_modules/store2 Completed in 0ms
+932 timing idealTree:node_modules/swc-loader Completed in 0ms
+933 timing idealTree:node_modules/synchronous-promise Completed in 0ms
+934 timing idealTree:node_modules/telejson Completed in 0ms
+935 timing idealTree:node_modules/tiny-invariant Completed in 0ms
+936 timing idealTree:node_modules/tocbot Completed in 0ms
+937 timing idealTree:node_modules/ts-dedent Completed in 0ms
+938 timing idealTree:node_modules/uglify-js Completed in 0ms
+939 silly placeDep ROOT @types/unist@2.0.11 OK for: unist-util-visit@2.0.3 want: ^2.0.0
+940 silly placeDep ROOT unist-util-is@4.1.0 OK for: unist-util-visit@2.0.3 want: ^4.0.0
+941 silly placeDep ROOT unist-util-visit-parents@3.1.1 OK for: unist-util-visit@2.0.3 want: ^3.0.0
+942 timing idealTree:node_modules/unist-util-visit Completed in 1ms
+943 timing idealTree:node_modules/@types/unist Completed in 0ms
+944 timing idealTree:node_modules/unist-util-is Completed in 0ms
+945 timing idealTree:node_modules/unist-util-visit-parents Completed in 0ms
+946 silly placeDep node_modules/unplugin webpack-virtual-modules@0.6.2 OK for: unplugin@1.16.1 want: ^0.6.2
+947 timing idealTree:node_modules/unplugin Completed in 0ms
+948 silly placeDep node_modules/url punycode@1.4.1 OK for: url@0.11.4 want: ^1.4.1
+949 timing idealTree:node_modules/url Completed in 1ms
+950 timing idealTree:node_modules/use-callback-ref Completed in 0ms
+951 silly placeDep ROOT @juggle/resize-observer@3.4.0 OK for: use-resize-observer@9.1.0 want: ^3.3.1
+952 timing idealTree:node_modules/use-resize-observer Completed in 0ms
+953 timing idealTree:node_modules/@juggle/resize-observer Completed in 0ms
+954 silly placeDep ROOT detect-node-es@1.1.0 OK for: use-sidecar@1.1.3 want: ^1.1.0
+955 timing idealTree:node_modules/use-sidecar Completed in 0ms
+956 timing idealTree:node_modules/detect-node-es Completed in 0ms
+957 silly placeDep ROOT is-arguments@1.2.0 OK for: util@0.12.5 want: ^1.0.4
+958 timing idealTree:node_modules/util Completed in 1ms
+959 timing idealTree:node_modules/is-arguments Completed in 0ms
+960 timing idealTree:node_modules/webpack-hot-middleware Completed in 0ms
+961 timing idealTree:node_modules/webpack-virtual-modules Completed in 0ms
+962 timing idealTree:node_modules/wordwrap Completed in 0ms
+963 timing idealTree:node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/primitive Completed in 0ms
+964 silly placeDep node_modules/@radix-ui/react-roving-focus @radix-ui/react-slot@1.2.3 OK for: @radix-ui/react-collection@1.1.7 want: 1.2.3
+965 timing idealTree:node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/react-collection Completed in 0ms
+966 timing idealTree:node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/react-compose-refs Completed in 0ms
+967 timing idealTree:node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/react-context Completed in 0ms
+968 timing idealTree:node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/react-direction Completed in 0ms
+969 silly placeDep node_modules/@radix-ui/react-roving-focus @radix-ui/react-use-layout-effect@1.1.1 OK for: @radix-ui/react-id@1.1.1 want: 1.1.1
+970 timing idealTree:node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/react-id Completed in 0ms
+971 timing idealTree:node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/react-primitive Completed in 0ms
+972 timing idealTree:node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/react-slot Completed in 0ms
+973 timing idealTree:node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/react-use-callback-ref Completed in 0ms
+974 silly placeDep ROOT @radix-ui/react-use-effect-event@0.0.2 OK for: @radix-ui/react-use-controllable-state@1.2.2 want: 0.0.2
+975 timing idealTree:node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/react-use-controllable-state Completed in 1ms
+976 silly placeDep node_modules/@radix-ui/react-use-effect-event @radix-ui/react-use-layout-effect@1.1.1 OK for: @radix-ui/react-use-effect-event@0.0.2 want: 1.1.1
+977 timing idealTree:node_modules/@radix-ui/react-use-effect-event Completed in 0ms
+978 timing idealTree:node_modules/@radix-ui/react-roving-focus/node_modules/@radix-ui/react-use-layout-effect Completed in 0ms
+979 silly placeDep node_modules/@radix-ui/react-separator @radix-ui/react-slot@1.2.3 OK for: @radix-ui/react-primitive@2.1.3 want: 1.2.3
+980 timing idealTree:node_modules/@radix-ui/react-separator/node_modules/@radix-ui/react-primitive Completed in 0ms
+981 silly placeDep node_modules/@radix-ui/react-separator @radix-ui/react-compose-refs@1.1.2 OK for: @radix-ui/react-slot@1.2.3 want: 1.1.2
+982 timing idealTree:node_modules/@radix-ui/react-separator/node_modules/@radix-ui/react-slot Completed in 0ms
+983 timing idealTree:node_modules/@radix-ui/react-separator/node_modules/@radix-ui/react-compose-refs Completed in 0ms
+984 timing idealTree:node_modules/@radix-ui/react-toggle-group/node_modules/@radix-ui/primitive Completed in 0ms
+985 timing idealTree:node_modules/@radix-ui/react-toggle-group/node_modules/@radix-ui/react-context Completed in 0ms
+986 timing idealTree:node_modules/@radix-ui/react-toggle-group/node_modules/@radix-ui/react-direction Completed in 0ms
+987 silly placeDep node_modules/@radix-ui/react-toggle-group @radix-ui/react-slot@1.2.3 OK for: @radix-ui/react-primitive@2.1.3 want: 1.2.3
+988 timing idealTree:node_modules/@radix-ui/react-toggle-group/node_modules/@radix-ui/react-primitive Completed in 1ms
+989 silly placeDep node_modules/@radix-ui/react-toggle-group @radix-ui/react-compose-refs@1.1.2 OK for: @radix-ui/react-slot@1.2.3 want: 1.1.2
+990 timing idealTree:node_modules/@radix-ui/react-toggle-group/node_modules/@radix-ui/react-slot Completed in 0ms
+991 timing idealTree:node_modules/@radix-ui/react-toggle-group/node_modules/@radix-ui/react-compose-refs Completed in 0ms
+992 silly placeDep node_modules/@radix-ui/react-toggle-group @radix-ui/react-use-layout-effect@1.1.1 OK for: @radix-ui/react-use-controllable-state@1.2.2 want: 1.1.1
+993 timing idealTree:node_modules/@radix-ui/react-toggle-group/node_modules/@radix-ui/react-use-controllable-state Completed in 0ms
+994 timing idealTree:node_modules/@radix-ui/react-toggle-group/node_modules/@radix-ui/react-use-layout-effect Completed in 0ms
+995 timing idealTree:node_modules/@radix-ui/react-toggle/node_modules/@radix-ui/primitive Completed in 0ms
+996 silly placeDep node_modules/@radix-ui/react-toggle @radix-ui/react-slot@1.2.3 OK for: @radix-ui/react-primitive@2.1.3 want: 1.2.3
+997 timing idealTree:node_modules/@radix-ui/react-toggle/node_modules/@radix-ui/react-primitive Completed in 0ms
+998 silly placeDep node_modules/@radix-ui/react-toggle @radix-ui/react-compose-refs@1.1.2 OK for: @radix-ui/react-slot@1.2.3 want: 1.1.2
+999 timing idealTree:node_modules/@radix-ui/react-toggle/node_modules/@radix-ui/react-slot Completed in 0ms
+1000 timing idealTree:node_modules/@radix-ui/react-toggle/node_modules/@radix-ui/react-compose-refs Completed in 0ms
+1001 silly placeDep node_modules/@radix-ui/react-toggle @radix-ui/react-use-layout-effect@1.1.1 OK for: @radix-ui/react-use-controllable-state@1.2.2 want: 1.1.1
+1002 timing idealTree:node_modules/@radix-ui/react-toggle/node_modules/@radix-ui/react-use-controllable-state Completed in 0ms
+1003 timing idealTree:node_modules/@radix-ui/react-toggle/node_modules/@radix-ui/react-use-layout-effect Completed in 0ms
+1004 timing idealTree:node_modules/@radix-ui/react-toolbar/node_modules/@radix-ui/primitive Completed in 0ms
+1005 timing idealTree:node_modules/@radix-ui/react-toolbar/node_modules/@radix-ui/react-context Completed in 0ms
+1006 timing idealTree:node_modules/@radix-ui/react-toolbar/node_modules/@radix-ui/react-direction Completed in 0ms
+1007 silly placeDep node_modules/@radix-ui/react-toolbar @radix-ui/react-slot@1.2.3 OK for: @radix-ui/react-primitive@2.1.3 want: 1.2.3
+1008 timing idealTree:node_modules/@radix-ui/react-toolbar/node_modules/@radix-ui/react-primitive Completed in 1ms
+1009 silly placeDep node_modules/@radix-ui/react-toolbar @radix-ui/react-compose-refs@1.1.2 OK for: @radix-ui/react-slot@1.2.3 want: 1.1.2
+1010 timing idealTree:node_modules/@radix-ui/react-toolbar/node_modules/@radix-ui/react-slot Completed in 0ms
+1011 timing idealTree:node_modules/@radix-ui/react-toolbar/node_modules/@radix-ui/react-compose-refs Completed in 0ms
+1012 timing idealTree:node_modules/@radix-ui/react-use-effect-event/node_modules/@radix-ui/react-use-layout-effect Completed in 0ms
+1013 timing idealTree:node_modules/@storybook/addon-actions/node_modules/uuid Completed in 0ms
+1014 silly placeDep node_modules/@storybook/addon-docs @jest/types@29.6.3 OK for: @jest/transform@29.7.0 want: ^29.6.3
+1015 silly placeDep node_modules/@storybook/addon-docs jest-haste-map@29.7.0 OK for: @jest/transform@29.7.0 want: ^29.7.0
+1016 silly placeDep node_modules/@storybook/addon-docs jest-regex-util@29.6.3 OK for: @jest/transform@29.7.0 want: ^29.6.3
+1017 silly placeDep node_modules/@storybook/addon-docs jest-util@29.7.0 OK for: @jest/transform@29.7.0 want: ^29.7.0
+1018 silly placeDep node_modules/@storybook/addon-docs write-file-atomic@4.0.2 OK for: @jest/transform@29.7.0 want: ^4.0.2
+1019 silly fetch manifest @types/yargs@^17.0.8
+1020 silly fetch manifest @jest/schemas@^29.6.3
+1021 silly fetch manifest jest-worker@^29.7.0
+1022 http fetch GET 200 https://registry.npmjs.org/jest-worker 205ms (cache miss)
+1023 http fetch GET 200 https://registry.npmjs.org/@jest%2fschemas 317ms (cache miss)
+1024 http fetch GET 200 https://registry.npmjs.org/@types%2fyargs 323ms (cache miss)
+1025 timing idealTree:node_modules/@storybook/addon-docs/node_modules/@jest/transform Completed in 325ms
+1026 silly placeDep node_modules/@storybook/addon-docs @jest/schemas@29.6.3 OK for: @jest/types@29.6.3 want: ^29.6.3
+1027 silly placeDep node_modules/@storybook/addon-docs @types/yargs@17.0.35 OK for: @jest/types@29.6.3 want: ^17.0.8
+1028 silly fetch manifest @sinclair/typebox@^0.27.8
+1029 http fetch GET 200 https://registry.npmjs.org/@sinclair%2ftypebox 354ms (cache miss)
+1030 timing idealTree:node_modules/@storybook/addon-docs/node_modules/@jest/types Completed in 356ms
+1031 silly placeDep node_modules/@storybook/addon-docs @sinclair/typebox@0.27.10 OK for: @jest/schemas@29.6.3 want: ^0.27.8
+1032 timing idealTree:node_modules/@storybook/addon-docs/node_modules/@jest/schemas Completed in 1ms
+1033 timing idealTree:node_modules/@storybook/addon-docs/node_modules/@sinclair/typebox Completed in 0ms
+1034 timing idealTree:node_modules/@storybook/addon-docs/node_modules/@types/yargs Completed in 0ms
+1035 timing idealTree:node_modules/@storybook/addon-docs/node_modules/fs-extra Completed in 0ms
+1036 silly placeDep node_modules/@storybook/addon-docs jest-worker@29.7.0 OK for: jest-haste-map@29.7.0 want: ^29.7.0
+1037 silly fetch manifest supports-color@^8.0.0
+1038 http fetch GET 200 https://registry.npmjs.org/supports-color 2ms (cache hit)
+1039 timing idealTree:node_modules/@storybook/addon-docs/node_modules/jest-haste-map Completed in 2ms
+1040 timing idealTree:node_modules/@storybook/addon-docs/node_modules/jest-regex-util Completed in 0ms
+1041 timing idealTree:node_modules/@storybook/addon-docs/node_modules/jest-util Completed in 0ms
+1042 silly placeDep node_modules/@storybook/addon-docs supports-color@8.1.1 OK for: jest-worker@29.7.0 want: ^8.0.0
+1043 timing idealTree:node_modules/@storybook/addon-docs/node_modules/jest-worker Completed in 1ms
+1044 timing idealTree:node_modules/@storybook/addon-docs/node_modules/supports-color Completed in 0ms
+1045 timing idealTree:node_modules/@storybook/addon-docs/node_modules/write-file-atomic Completed in 0ms
+1046 silly placeDep ROOT undici-types@5.26.5 OK for: @types/node@18.19.130 want: ~5.26.4
+1047 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/@types/node Completed in 0ms
+1048 timing idealTree:node_modules/undici-types Completed in 0ms
+1049 silly placeDep node_modules/@storybook/builder-webpack5 find-cache-dir@4.0.0 OK for: babel-loader@9.2.1 want: ^4.0.0
+1050 silly fetch manifest pkg-dir@^7.0.0
+1051 silly fetch manifest common-path-prefix@^3.0.0
+1052 http fetch GET 200 https://registry.npmjs.org/common-path-prefix 254ms (cache miss)
+1053 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/babel-loader Completed in 256ms
+1054 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/es-module-lexer Completed in 0ms
+1055 silly placeDep ROOT common-path-prefix@3.0.0 OK for: find-cache-dir@4.0.0 want: ^3.0.0
+1056 silly placeDep node_modules/@storybook/builder-webpack5 pkg-dir@7.0.0 OK for: find-cache-dir@4.0.0 want: ^7.0.0
+1057 silly fetch manifest find-up@^6.3.0
+1058 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/find-cache-dir Completed in 1ms
+1059 timing idealTree:node_modules/common-path-prefix Completed in 0ms
+1060 silly placeDep node_modules/@storybook/builder-webpack5/node_modules/fork-ts-checker-webpack-plugin fs-extra@10.1.0 OK for: fork-ts-checker-webpack-plugin@8.0.0 want: ^10.0.0
+1061 silly placeDep ROOT node-abort-controller@3.1.1 OK for: fork-ts-checker-webpack-plugin@8.0.0 want: ^3.0.1
+1062 silly placeDep node_modules/@storybook/builder-webpack5/node_modules/fork-ts-checker-webpack-plugin schema-utils@3.3.0 OK for: fork-ts-checker-webpack-plugin@8.0.0 want: ^3.1.1
+1063 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/fork-ts-checker-webpack-plugin Completed in 2ms
+1064 timing idealTree:node_modules/node-abort-controller Completed in 0ms
+1065 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/fs-extra Completed in 0ms
+1066 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/magic-string Completed in 0ms
+1067 silly placeDep node_modules/@storybook/builder-webpack5 find-up@6.3.0 OK for: pkg-dir@7.0.0 want: ^6.3.0
+1068 silly fetch manifest locate-path@^7.1.0
+1069 silly fetch manifest path-exists@^5.0.0
+1070 http fetch GET 200 https://registry.npmjs.org/path-exists 3ms (cache hit)
+1071 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/pkg-dir Completed in 4ms
+1072 silly placeDep node_modules/@storybook/builder-webpack5 locate-path@7.2.0 OK for: find-up@6.3.0 want: ^7.1.0
+1073 silly placeDep node_modules/@storybook/builder-webpack5 path-exists@5.0.0 OK for: find-up@6.3.0 want: ^5.0.0
+1074 silly fetch manifest p-locate@^6.0.0
+1075 http fetch GET 200 https://registry.npmjs.org/p-locate 4ms (cache hit)
+1076 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/find-up Completed in 5ms
+1077 silly placeDep node_modules/@storybook/builder-webpack5 p-locate@6.0.0 OK for: locate-path@7.2.0 want: ^6.0.0
+1078 silly fetch manifest p-limit@^4.0.0
+1079 http fetch GET 200 https://registry.npmjs.org/p-limit 4ms (cache hit)
+1080 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/locate-path Completed in 4ms
+1081 silly placeDep node_modules/@storybook/builder-webpack5 p-limit@4.0.0 OK for: p-locate@6.0.0 want: ^4.0.0
+1082 silly fetch manifest yocto-queue@^1.0.0
+1083 http fetch GET 200 https://registry.npmjs.org/yocto-queue 3ms (cache hit)
+1084 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/p-locate Completed in 4ms
+1085 silly placeDep node_modules/@storybook/builder-webpack5 yocto-queue@1.2.2 OK for: p-limit@4.0.0 want: ^1.0.0
+1086 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/p-limit Completed in 1ms
+1087 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/path-exists Completed in 0ms
+1088 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/webpack-dev-middleware Completed in 0ms
+1089 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/yocto-queue Completed in 0ms
+1090 timing idealTree:node_modules/@storybook/core-common/node_modules/@types/node Completed in 0ms
+1091 silly placeDep node_modules/@storybook/core-common locate-path@6.0.0 OK for: find-up@5.0.0 want: ^6.0.0
+1092 silly fetch manifest p-locate@^5.0.0
+1093 timing idealTree:node_modules/@storybook/core-common/node_modules/find-up Completed in 1ms
+1094 timing idealTree:node_modules/@storybook/core-common/node_modules/fs-extra Completed in 0ms
+1095 silly placeDep ROOT foreground-child@3.3.1 OK for: glob@10.5.0 want: ^3.1.0
+1096 silly placeDep ROOT jackspeak@3.4.3 OK for: glob@10.5.0 want: ^3.1.2
+1097 silly placeDep node_modules/@storybook/core-common minimatch@9.0.9 OK for: glob@10.5.0 want: ^9.0.4
+1098 silly placeDep ROOT minipass@7.1.3 OK for: glob@10.5.0 want: ^7.1.2
+1099 silly placeDep ROOT package-json-from-dist@1.0.1 OK for: glob@10.5.0 want: ^1.0.0
+1100 silly placeDep ROOT path-scurry@1.11.1 OK for: glob@10.5.0 want: ^1.11.1
+1101 silly fetch manifest signal-exit@^4.0.1
+1102 silly fetch manifest @isaacs/cliui@^8.0.2
+1103 silly fetch manifest @pkgjs/parseargs@^0.11.0
+1104 silly fetch manifest brace-expansion@^2.0.2
+1105 silly fetch manifest lru-cache@^10.2.0
+1106 http fetch GET 200 https://registry.npmjs.org/@isaacs%2fcliui 7ms (cache hit)
+1107 http fetch GET 200 https://registry.npmjs.org/lru-cache 7ms (cache hit)
+1108 http fetch GET 200 https://registry.npmjs.org/signal-exit 9ms (cache hit)
+1109 http fetch GET 200 https://registry.npmjs.org/@pkgjs%2fparseargs 8ms (cache hit)
+1110 http fetch GET 200 https://registry.npmjs.org/brace-expansion 8ms (cache hit)
+1111 timing idealTree:node_modules/@storybook/core-common/node_modules/glob Completed in 12ms
+1112 silly placeDep node_modules/foreground-child signal-exit@4.1.0 OK for: foreground-child@3.3.1 want: ^4.0.1
+1113 timing idealTree:node_modules/foreground-child Completed in 1ms
+1114 silly placeDep ROOT @isaacs/cliui@8.0.2 OK for: jackspeak@3.4.3 want: ^8.0.2
+1115 silly placeDep ROOT @pkgjs/parseargs@0.11.0 OK for: jackspeak@3.4.3 want: ^0.11.0
+1116 silly fetch manifest wrap-ansi@^8.1.0
+1117 silly fetch manifest strip-ansi@^7.0.1
+1118 silly fetch manifest string-width@^5.1.2
+1119 silly fetch manifest wrap-ansi-cjs@npm:wrap-ansi@^7.0.0
+1120 silly fetch manifest strip-ansi-cjs@npm:strip-ansi@^6.0.1
+1121 silly fetch manifest string-width-cjs@npm:string-width@^4.2.0
+1122 http fetch GET 200 https://registry.npmjs.org/strip-ansi 2ms (cache hit)
+1123 http fetch GET 200 https://registry.npmjs.org/string-width 3ms (cache hit)
+1124 http fetch GET 200 https://registry.npmjs.org/wrap-ansi 3ms (cache hit)
+1125 timing idealTree:node_modules/jackspeak Completed in 4ms
+1126 silly placeDep node_modules/@isaacs/cliui string-width@5.1.2 OK for: @isaacs/cliui@8.0.2 want: ^5.1.2
+1127 silly placeDep ROOT string-width-cjs@4.2.3 OK for: @isaacs/cliui@8.0.2 want: npm:string-width@^4.2.0
+1128 silly placeDep node_modules/@isaacs/cliui strip-ansi@7.2.0 OK for: @isaacs/cliui@8.0.2 want: ^7.0.1
+1129 silly placeDep ROOT strip-ansi-cjs@6.0.1 OK for: @isaacs/cliui@8.0.2 want: npm:strip-ansi@^6.0.1
+1130 silly placeDep node_modules/@isaacs/cliui wrap-ansi@8.1.0 OK for: @isaacs/cliui@8.0.2 want: ^8.1.0
+1131 silly placeDep ROOT wrap-ansi-cjs@7.0.0 OK for: @isaacs/cliui@8.0.2 want: npm:wrap-ansi@^7.0.0
+1132 silly fetch manifest eastasianwidth@^0.2.0
+1133 silly fetch manifest emoji-regex@^8.0.0
+1134 silly fetch manifest ansi-regex@^6.2.2
+1135 silly fetch manifest ansi-styles@^6.1.0
+1136 http fetch GET 200 https://registry.npmjs.org/eastasianwidth 2ms (cache hit)
+1137 http fetch GET 200 https://registry.npmjs.org/ansi-regex 3ms (cache hit)
+1138 http fetch GET 200 https://registry.npmjs.org/emoji-regex 3ms (cache hit)
+1139 http fetch GET 200 https://registry.npmjs.org/ansi-styles 3ms (cache hit)
+1140 timing idealTree:node_modules/@isaacs/cliui Completed in 6ms
+1141 timing idealTree:node_modules/@pkgjs/parseargs Completed in 0ms
+1142 timing idealTree:node_modules/minipass Completed in 0ms
+1143 timing idealTree:node_modules/package-json-from-dist Completed in 0ms
+1144 silly placeDep node_modules/path-scurry lru-cache@10.4.3 OK for: path-scurry@1.11.1 want: ^10.2.0
+1145 timing idealTree:node_modules/path-scurry Completed in 0ms
+1146 silly placeDep node_modules/string-width-cjs emoji-regex@8.0.0 OK for: string-width@4.2.3 want: ^8.0.0
+1147 timing idealTree:node_modules/string-width-cjs Completed in 0ms
+1148 timing idealTree:node_modules/strip-ansi-cjs Completed in 0ms
+1149 timing idealTree:node_modules/wrap-ansi-cjs Completed in 0ms
+1150 silly placeDep ROOT eastasianwidth@0.2.0 OK for: string-width@5.1.2 want: ^0.2.0
+1151 timing idealTree:node_modules/@isaacs/cliui/node_modules/string-width Completed in 1ms
+1152 timing idealTree:node_modules/eastasianwidth Completed in 0ms
+1153 silly placeDep node_modules/@isaacs/cliui ansi-regex@6.2.2 OK for: strip-ansi@7.2.0 want: ^6.2.2
+1154 timing idealTree:node_modules/@isaacs/cliui/node_modules/strip-ansi Completed in 0ms
+1155 timing idealTree:node_modules/@isaacs/cliui/node_modules/ansi-regex Completed in 0ms
+1156 silly placeDep node_modules/@isaacs/cliui ansi-styles@6.2.3 OK for: wrap-ansi@8.1.0 want: ^6.1.0
+1157 timing idealTree:node_modules/@isaacs/cliui/node_modules/wrap-ansi Completed in 0ms
+1158 timing idealTree:node_modules/@isaacs/cliui/node_modules/ansi-styles Completed in 0ms
+1159 silly placeDep node_modules/@storybook/core-common p-locate@5.0.0 OK for: locate-path@6.0.0 want: ^5.0.0
+1160 silly fetch manifest p-limit@^3.0.2
+1161 timing idealTree:node_modules/@storybook/core-common/node_modules/locate-path Completed in 0ms
+1162 silly placeDep node_modules/@storybook/core-common brace-expansion@2.0.2 OK for: minimatch@9.0.9 want: ^2.0.2
+1163 timing idealTree:node_modules/@storybook/core-common/node_modules/minimatch Completed in 1ms
+1164 timing idealTree:node_modules/@storybook/core-common/node_modules/brace-expansion Completed in 0ms
+1165 silly placeDep node_modules/@storybook/core-common p-limit@3.1.0 OK for: p-locate@5.0.0 want: ^3.0.2
+1166 timing idealTree:node_modules/@storybook/core-common/node_modules/p-locate Completed in 0ms
+1167 timing idealTree:node_modules/@storybook/core-common/node_modules/p-limit Completed in 0ms
+1168 timing idealTree:node_modules/@storybook/core-common/node_modules/pkg-dir Completed in 0ms
+1169 timing idealTree:node_modules/@storybook/core-webpack/node_modules/@types/node Completed in 0ms
+1170 timing idealTree:node_modules/@storybook/csf-tools/node_modules/fs-extra Completed in 0ms
+1171 timing idealTree:node_modules/@storybook/csf/node_modules/type-fest Completed in 0ms
+1172 timing idealTree:node_modules/@storybook/preset-react-webpack/node_modules/@types/node Completed in 0ms
+1173 timing idealTree:node_modules/@storybook/preset-react-webpack/node_modules/fs-extra Completed in 0ms
+1174 timing idealTree:node_modules/@storybook/preset-react-webpack/node_modules/magic-string Completed in 0ms
+1175 timing idealTree:node_modules/@storybook/preset-react-webpack/node_modules/react-refresh Completed in 0ms
+1176 timing idealTree:node_modules/@storybook/react-webpack5/node_modules/@types/node Completed in 0ms
+1177 timing idealTree:node_modules/@storybook/react/node_modules/@types/estree Completed in 0ms
+1178 timing idealTree:node_modules/@storybook/react/node_modules/@types/node Completed in 0ms
+1179 timing idealTree:node_modules/@storybook/react/node_modules/acorn Completed in 0ms
+1180 timing idealTree:node_modules/@storybook/react/node_modules/type-fest Completed in 0ms
+1181 timing idealTree:node_modules/@types/node-fetch/node_modules/form-data Completed in 0ms
+1182 timing idealTree:node_modules/file-system-cache/node_modules/fs-extra Completed in 0ms
+1183 timing idealTree:node_modules/foreground-child/node_modules/signal-exit Completed in 0ms
+1184 timing idealTree:node_modules/handlebars/node_modules/source-map Completed in 0ms
+1185 timing idealTree:node_modules/lazy-universal-dotenv/node_modules/dotenv Completed in 0ms
+1186 timing idealTree:node_modules/lazy-universal-dotenv/node_modules/dotenv-expand Completed in 0ms
+1187 silly placeDep node_modules/node-fetch tr46@0.0.3 OK for: whatwg-url@5.0.0 want: ~0.0.3
+1188 silly placeDep node_modules/node-fetch webidl-conversions@3.0.1 OK for: whatwg-url@5.0.0 want: ^3.0.0
+1189 timing idealTree:node_modules/node-fetch/node_modules/whatwg-url Completed in 1ms
+1190 timing idealTree:node_modules/node-fetch/node_modules/tr46 Completed in 0ms
+1191 timing idealTree:node_modules/node-fetch/node_modules/webidl-conversions Completed in 0ms
+1192 timing idealTree:node_modules/path-scurry/node_modules/lru-cache Completed in 0ms
+1193 timing idealTree:node_modules/react-docgen/node_modules/@types/doctrine Completed in 0ms
+1194 timing idealTree:node_modules/react-docgen/node_modules/@types/resolve Completed in 0ms
+1195 timing idealTree:node_modules/react-docgen/node_modules/strip-indent Completed in 0ms
+1196 timing idealTree:node_modules/react-element-to-jsx-string/node_modules/react-is Completed in 0ms
+1197 timing idealTree:node_modules/recast/node_modules/source-map Completed in 0ms
+1198 timing idealTree:node_modules/string-width-cjs/node_modules/emoji-regex Completed in 0ms
+1199 timing idealTree:node_modules/unplugin/node_modules/webpack-virtual-modules Completed in 0ms
+1200 timing idealTree:node_modules/url/node_modules/punycode Completed in 0ms
+1201 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/fork-ts-checker-webpack-plugin/node_modules/fs-extra Completed in 0ms
+1202 timing idealTree:node_modules/@storybook/builder-webpack5/node_modules/fork-ts-checker-webpack-plugin/node_modules/schema-utils Completed in 0ms
+1203 timing idealTree:buildDeps Completed in 38189ms
+1204 timing idealTree:fixDepFlags Completed in 7ms
+1205 warn EBADENGINE Unsupported engine {
+1205 warn EBADENGINE   package: '@csstools/selector-specificity@2.2.0',
+1205 warn EBADENGINE   required: { node: '^14 || ^16 || >=18' },
+1205 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1205 warn EBADENGINE }
+1206 warn EBADENGINE Unsupported engine {
+1206 warn EBADENGINE   package: '@testing-library/dom@10.4.1',
+1206 warn EBADENGINE   required: { node: '>=18' },
+1206 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1206 warn EBADENGINE }
+1207 warn EBADENGINE Unsupported engine {
+1207 warn EBADENGINE   package: '@testing-library/react@16.3.2',
+1207 warn EBADENGINE   required: { node: '>=18' },
+1207 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1207 warn EBADENGINE }
+1208 warn EBADENGINE Unsupported engine {
+1208 warn EBADENGINE   package: 'react-hook-form@7.71.2',
+1208 warn EBADENGINE   required: { node: '>=18.0.0' },
+1208 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1208 warn EBADENGINE }
+1209 warn EBADENGINE Unsupported engine {
+1209 warn EBADENGINE   package: 'react-router@7.13.1',
+1209 warn EBADENGINE   required: { node: '>=20.0.0' },
+1209 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1209 warn EBADENGINE }
+1210 warn EBADENGINE Unsupported engine {
+1210 warn EBADENGINE   package: 'react-router-dom@7.13.1',
+1210 warn EBADENGINE   required: { node: '>=20.0.0' },
+1210 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1210 warn EBADENGINE }
+1211 warn EBADENGINE Unsupported engine {
+1211 warn EBADENGINE   package: 'cookie@1.1.1',
+1211 warn EBADENGINE   required: { node: '>=18' },
+1211 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1211 warn EBADENGINE }
+1212 warn EBADENGINE Unsupported engine {
+1212 warn EBADENGINE   package: 'postcss-load-config@6.0.1',
+1212 warn EBADENGINE   required: { node: '>= 18' },
+1212 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1212 warn EBADENGINE }
+1213 warn EBADENGINE Unsupported engine {
+1213 warn EBADENGINE   package: '@jest/transform@29.7.0',
+1213 warn EBADENGINE   required: { node: '^14.15.0 || ^16.10.0 || >=18.0.0' },
+1213 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1213 warn EBADENGINE }
+1214 warn EBADENGINE Unsupported engine {
+1214 warn EBADENGINE   package: '@jest/types@29.6.3',
+1214 warn EBADENGINE   required: { node: '^14.15.0 || ^16.10.0 || >=18.0.0' },
+1214 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1214 warn EBADENGINE }
+1215 warn EBADENGINE Unsupported engine {
+1215 warn EBADENGINE   package: 'jest-haste-map@29.7.0',
+1215 warn EBADENGINE   required: { node: '^14.15.0 || ^16.10.0 || >=18.0.0' },
+1215 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1215 warn EBADENGINE }
+1216 warn EBADENGINE Unsupported engine {
+1216 warn EBADENGINE   package: 'jest-regex-util@29.6.3',
+1216 warn EBADENGINE   required: { node: '^14.15.0 || ^16.10.0 || >=18.0.0' },
+1216 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1216 warn EBADENGINE }
+1217 warn EBADENGINE Unsupported engine {
+1217 warn EBADENGINE   package: 'jest-util@29.7.0',
+1217 warn EBADENGINE   required: { node: '^14.15.0 || ^16.10.0 || >=18.0.0' },
+1217 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1217 warn EBADENGINE }
+1218 warn EBADENGINE Unsupported engine {
+1218 warn EBADENGINE   package: '@jest/schemas@29.6.3',
+1218 warn EBADENGINE   required: { node: '^14.15.0 || ^16.10.0 || >=18.0.0' },
+1218 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1218 warn EBADENGINE }
+1219 warn EBADENGINE Unsupported engine {
+1219 warn EBADENGINE   package: 'jest-worker@29.7.0',
+1219 warn EBADENGINE   required: { node: '^14.15.0 || ^16.10.0 || >=18.0.0' },
+1219 warn EBADENGINE   current: { node: 'v17.9.0', npm: '8.5.5' }
+1219 warn EBADENGINE }
+1220 timing idealTree Completed in 38436ms
+1221 timing reify:loadTrees Completed in 38437ms
+1222 timing reify:diffTrees Completed in 38ms
+1223 silly reify mark retired [
+1223 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/airbnb-js-shims'
+1223 silly reify ]
+1224 silly reify mark retired [
+1224 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ajv-errors'
+1224 silly reify ]
+1225 silly reify mark retired [
+1225 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ansi-align'
+1225 silly reify ]
+1226 silly reify mark retired [
+1226 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ansi-to-html'
+1226 silly reify ]
+1227 silly reify mark retired [
+1227 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/app-root-dir'
+1227 silly reify ]
+1228 silly reify mark retired [
+1228 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/are-we-there-yet'
+1228 silly reify ]
+1229 silly reify mark retired [
+1229 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/arr-diff'
+1229 silly reify ]
+1230 silly reify mark retired [
+1230 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/arr-flatten'
+1230 silly reify ]
+1231 silly reify mark retired [
+1231 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/aproba'
+1231 silly reify ]
+1232 silly reify mark retired [
+1232 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/arrify'
+1232 silly reify ]
+1233 silly reify mark retired [
+1233 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/asn1.js'
+1233 silly reify ]
+1234 silly reify mark retired [
+1234 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/assert'
+1234 silly reify ]
+1235 silly reify mark retired [
+1235 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ast-types'
+1235 silly reify ]
+1236 silly reify mark retired [
+1236 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/atob'
+1236 silly reify ]
+1237 silly reify mark retired [
+1237 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/babel-plugin-add-react-displayname'
+1237 silly reify ]
+1238 silly reify mark retired [
+1238 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/babel-plugin-apply-mdx-type-prop'
+1238 silly reify ]
+1239 silly reify mark retired [
+1239 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/babel-plugin-extract-import-names'
+1239 silly reify ]
+1240 silly reify mark retired [
+1240 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/babel-plugin-react-docgen'
+1240 silly reify ]
+1241 silly reify mark retired [
+1241 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/bail'
+1241 silly reify ]
+1242 silly reify mark retired [
+1242 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/base'
+1242 silly reify ]
+1243 silly reify mark retired [
+1243 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/better-opn'
+1243 silly reify ]
+1244 silly reify mark retired [
+1244 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/boxen'
+1244 silly reify ]
+1245 silly reify mark retired [
+1245 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/bplist-parser'
+1245 silly reify ]
+1246 silly reify mark retired [
+1246 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/browserify-sign'
+1246 silly reify ]
+1247 silly reify mark retired [
+1247 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/buffer'
+1247 silly reify ]
+1248 silly reify mark retired [
+1248 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/c8'
+1248 silly reify ]
+1249 silly reify mark retired [
+1249 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/cacache'
+1249 silly reify ]
+1250 silly reify mark retired [
+1250 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/cache-base'
+1250 silly reify ]
+1251 silly reify mark retired [
+1251 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/camelcase-keys'
+1251 silly reify ]
+1252 silly reify mark retired [
+1252 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/character-entities'
+1252 silly reify ]
+1253 silly reify mark retired [
+1253 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/character-entities-legacy'
+1253 silly reify ]
+1254 silly reify mark retired [
+1254 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/chownr'
+1254 silly reify ]
+1255 silly reify mark retired [
+1255 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/class-utils'
+1255 silly reify ]
+1256 silly reify mark retired [
+1256 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/clean-stack'
+1256 silly reify ]
+1257 silly reify mark retired [
+1257 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/cli-table3'
+1257 silly reify ]
+1258 silly reify mark retired [
+1258 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/clone-deep'
+1258 silly reify ]
+1259 silly reify mark retired [
+1259 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/collapse-white-space'
+1259 silly reify ]
+1260 silly reify mark retired [
+1260 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/cli-boxes'
+1260 silly reify ]
+1261 silly reify mark retired [
+1261 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/comma-separated-tokens'
+1261 silly reify ]
+1262 silly reify mark retired [
+1262 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/concat-stream'
+1262 silly reify ]
+1263 silly reify mark retired [
+1263 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/console-browserify'
+1263 silly reify ]
+1264 silly reify mark retired [
+1264 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/copy-descriptor'
+1264 silly reify ]
+1265 silly reify mark retired [
+1265 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/copy-concurrently'
+1265 silly reify ]
+1266 silly reify mark retired [
+1266 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/cp-file'
+1266 silly reify ]
+1267 silly reify mark retired [
+1267 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/cpy'
+1267 silly reify ]
+1268 silly reify mark retired [
+1268 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/create-ecdh'
+1268 silly reify ]
+1269 silly reify mark retired [
+1269 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/crypto-browserify'
+1269 silly reify ]
+1270 silly reify mark retired [
+1270 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/decamelize'
+1270 silly reify ]
+1271 silly reify mark retired [
+1271 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/decode-uri-component'
+1271 silly reify ]
+1272 silly reify mark retired [
+1272 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/default-browser-id'
+1272 silly reify ]
+1273 silly reify mark retired [
+1273 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/delegates'
+1273 silly reify ]
+1274 silly reify mark retired [
+1274 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/des.js'
+1274 silly reify ]
+1275 silly reify mark retired [
+1275 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/detab'
+1275 silly reify ]
+1276 silly reify mark retired [
+1276 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/detect-port'
+1276 silly reify ]
+1277 silly reify mark retired [
+1277 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/detect-package-manager'
+1277 silly reify ]
+1278 silly reify mark retired [
+1278 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/diffie-hellman'
+1278 silly reify ]
+1279 silly reify mark retired [
+1279 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/duplexify'
+1279 silly reify ]
+1280 silly reify mark retired [
+1280 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/elliptic'
+1280 silly reify ]
+1281 silly reify mark retired [
+1281 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/endent'
+1281 silly reify ]
+1282 silly reify mark retired [
+1282 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/es5-shim'
+1282 silly reify ]
+1283 silly reify mark retired [
+1283 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/es6-shim'
+1283 silly reify ]
+1284 silly reify mark retired [
+1284 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/expand-brackets'
+1284 silly reify ]
+1285 silly reify mark retired [
+1285 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/extend-shallow'
+1285 silly reify ]
+1286 silly reify mark retired [
+1286 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/extglob'
+1286 silly reify ]
+1287 silly reify mark retired [
+1287 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/fast-json-parse'
+1287 silly reify ]
+1288 silly reify mark retired [
+1288 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/fetch-retry'
+1288 silly reify ]
+1289 silly reify mark retired [
+1289 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/file-system-cache'
+1289 silly reify ]
+1290 silly reify mark retired [
+1290 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/flush-write-stream'
+1290 silly reify ]
+1291 silly reify mark retired [
+1291 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/for-in'
+1291 silly reify ]
+1292 silly reify mark retired [
+1292 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/foreground-child'
+1292 silly reify ]
+1293 silly reify mark retired [
+1293 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/from2'
+1293 silly reify ]
+1294 silly reify mark retired [
+1294 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/fs-minipass'
+1294 silly reify ]
+1295 silly reify mark retired [
+1295 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/fs-write-stream-atomic'
+1295 silly reify ]
+1296 silly reify mark retired [
+1296 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/gauge'
+1296 silly reify ]
+1297 silly reify mark retired [
+1297 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/get-stdin'
+1297 silly reify ]
+1298 silly reify mark retired [
+1298 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/get-value'
+1298 silly reify ]
+1299 silly reify mark retired [
+1299 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/global'
+1299 silly reify ]
+1300 silly reify mark retired [
+1300 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/handlebars'
+1300 silly reify ]
+1301 silly reify mark retired [
+1301 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/has-glob'
+1301 silly reify ]
+1302 silly reify mark retired [
+1302 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/has-unicode'
+1302 silly reify ]
+1303 silly reify mark retired [
+1303 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/has-value'
+1303 silly reify ]
+1304 silly reify mark retired [
+1304 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/has-values'
+1304 silly reify ]
+1305 silly reify mark retired [
+1305 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hash-base'
+1305 silly reify ]
+1306 silly reify mark retired [
+1306 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hash.js'
+1306 silly reify ]
+1307 silly reify mark retired [
+1307 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hast-util-from-parse5'
+1307 silly reify ]
+1308 silly reify mark retired [
+1308 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hast-util-parse-selector'
+1308 silly reify ]
+1309 silly reify mark retired [
+1309 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hast-util-raw'
+1309 silly reify ]
+1310 silly reify mark retired [
+1310 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hast-util-to-parse5'
+1310 silly reify ]
+1311 silly reify mark retired [
+1311 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hastscript'
+1311 silly reify ]
+1312 silly reify mark retired [
+1312 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hmac-drbg'
+1312 silly reify ]
+1313 silly reify mark retired [
+1313 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/html-tags'
+1313 silly reify ]
+1314 silly reify mark retired [
+1314 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/html-void-elements'
+1314 silly reify ]
+1315 silly reify mark retired [
+1315 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/infer-owner'
+1315 silly reify ]
+1316 silly reify mark retired [
+1316 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/interpret'
+1316 silly reify ]
+1317 silly reify mark retired [
+1317 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-extendable'
+1317 silly reify ]
+1318 silly reify mark retired [
+1318 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-function'
+1318 silly reify ]
+1319 silly reify mark retired [
+1319 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-decimal'
+1319 silly reify ]
+1320 silly reify mark retired [
+1320 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-hexadecimal'
+1320 silly reify ]
+1321 silly reify mark retired [
+1321 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-plain-object'
+1321 silly reify ]
+1322 silly reify mark retired [
+1322 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-whitespace-character'
+1322 silly reify ]
+1323 silly reify mark retired [
+1323 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-windows'
+1323 silly reify ]
+1324 silly reify mark retired [
+1324 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-word-character'
+1324 silly reify ]
+1325 silly reify mark retired [
+1325 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/isomorphic-unfetch'
+1325 silly reify ]
+1326 silly reify mark retired [
+1326 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/iterate-value'
+1326 silly reify ]
+1327 silly reify mark retired [
+1327 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/js-string-escape'
+1327 silly reify ]
+1328 silly reify mark retired [
+1328 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/json-parse-better-errors'
+1328 silly reify ]
+1329 silly reify mark retired [
+1329 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/lazy-universal-dotenv'
+1329 silly reify ]
+1330 silly reify mark retired [
+1330 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/junk'
+1330 silly reify ]
+1331 silly reify mark retired [
+1331 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/load-json-file'
+1331 silly reify ]
+1332 silly reify mark retired [
+1332 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/map-obj'
+1332 silly reify ]
+1333 silly reify mark retired [
+1333 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/map-visit'
+1333 silly reify ]
+1334 silly reify mark retired [
+1334 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/markdown-escapes'
+1334 silly reify ]
+1335 silly reify mark retired [
+1335 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/md5.js'
+1335 silly reify ]
+1336 silly reify mark retired [
+1336 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/mdast-squeeze-paragraphs'
+1336 silly reify ]
+1337 silly reify mark retired [
+1337 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/mdast-util-to-hast'
+1337 silly reify ]
+1338 silly reify mark retired [
+1338 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/mdurl'
+1338 silly reify ]
+1339 silly reify mark retired [
+1339 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/memoizerific'
+1339 silly reify ]
+1340 silly reify mark retired [
+1340 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/memory-fs'
+1340 silly reify ]
+1341 silly reify mark retired [
+1341 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/meow'
+1341 silly reify ]
+1342 silly reify mark retired [
+1342 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/miller-rabin'
+1342 silly reify ]
+1343 silly reify mark retired [
+1343 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/min-document'
+1343 silly reify ]
+1344 silly reify mark retired [
+1344 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/minipass'
+1344 silly reify ]
+1345 silly reify mark retired [
+1345 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/minipass-flush'
+1345 silly reify ]
+1346 silly reify mark retired [
+1346 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/minipass-pipeline'
+1346 silly reify ]
+1347 silly reify mark retired [
+1347 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/minizlib'
+1347 silly reify ]
+1348 silly reify mark retired [
+1348 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/move-concurrently'
+1348 silly reify ]
+1349 silly reify mark retired [
+1349 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/nan'
+1349 silly reify ]
+1350 silly reify mark retired [
+1350 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/nested-error-stacks'
+1350 silly reify ]
+1351 silly reify mark retired [
+1351 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/node-fetch'
+1351 silly reify ]
+1352 silly reify mark retired [
+1352 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/node-libs-browser'
+1352 silly reify ]
+1353 silly reify mark retired [
+1353 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/normalize-package-data'
+1353 silly reify ]
+1354 silly reify mark retired [
+1354 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/normalize-range'
+1354 silly reify ]
+1355 silly reify mark retired [
+1355 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/npmlog'
+1355 silly reify ]
+1356 silly reify mark retired [
+1356 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/num2fraction'
+1356 silly reify ]
+1357 silly reify mark retired [
+1357 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/object-copy'
+1357 silly reify ]
+1358 silly reify mark retired [
+1358 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/object-visit'
+1358 silly reify ]
+1359 silly reify mark retired [
+1359 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/object.pick'
+1359 silly reify ]
+1360 silly reify mark retired [
+1360 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/objectorarray'
+1360 silly reify ]
+1361 silly reify mark retired [
+1361 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/os-browserify'
+1361 silly reify ]
+1362 silly reify mark retired [
+1362 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/os-homedir'
+1362 silly reify ]
+1363 silly reify mark retired [
+1363 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/p-all'
+1363 silly reify ]
+1364 silly reify mark retired [
+1364 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/p-event'
+1364 silly reify ]
+1365 silly reify mark retired [
+1365 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/p-filter'
+1365 silly reify ]
+1366 silly reify mark retired [
+1366 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/p-map'
+1366 silly reify ]
+1367 silly reify mark retired [
+1367 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/p-timeout'
+1367 silly reify ]
+1368 silly reify mark retired [
+1368 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/pako'
+1368 silly reify ]
+1369 silly reify mark retired [
+1369 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/parallel-transform'
+1369 silly reify ]
+1370 silly reify mark retired [
+1370 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/pascalcase'
+1370 silly reify ]
+1371 silly reify mark retired [
+1371 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/posix-character-classes'
+1371 silly reify ]
+1372 silly reify mark retired [
+1372 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/polished'
+1372 silly reify ]
+1373 silly reify mark retired [
+1373 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/pretty-hrtime'
+1373 silly reify ]
+1374 silly reify mark retired [
+1374 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/process'
+1374 silly reify ]
+1375 silly reify mark retired [
+1375 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/promise-inflight'
+1375 silly reify ]
+1376 silly reify mark retired [
+1376 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/promise.allsettled'
+1376 silly reify ]
+1377 silly reify mark retired [
+1377 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/promise.prototype.finally'
+1377 silly reify ]
+1378 silly reify mark retired [
+1378 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/property-information'
+1378 silly reify ]
+1379 silly reify mark retired [
+1379 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/public-encrypt'
+1379 silly reify ]
+1380 silly reify mark retired [
+1380 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/pumpify'
+1380 silly reify ]
+1381 silly reify mark retired [
+1381 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/querystring-es3'
+1381 silly reify ]
+1382 silly reify mark retired [
+1382 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ramda'
+1382 silly reify ]
+1383 silly reify mark retired [
+1383 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/raw-loader'
+1383 silly reify ]
+1384 silly reify mark retired [
+1384 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/react-docgen'
+1384 silly reify ]
+1385 silly reify mark retired [
+1385 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/react-docgen-typescript'
+1385 silly reify ]
+1386 silly reify mark retired [
+1386 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/react-element-to-jsx-string'
+1386 silly reify ]
+1387 silly reify mark retired [
+1387 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/react-inspector'
+1387 silly reify ]
+1388 silly reify mark retired [
+1388 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/read-pkg'
+1388 silly reify ]
+1389 silly reify mark retired [
+1389 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/read-pkg-up'
+1389 silly reify ]
+1390 silly reify mark retired [
+1390 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/regex-not'
+1390 silly reify ]
+1391 silly reify mark retired [
+1391 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/remark-mdx'
+1391 silly reify ]
+1392 silly reify mark retired [
+1392 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/remark-parse'
+1392 silly reify ]
+1393 silly reify mark retired [
+1393 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/remark-squeeze-paragraphs'
+1393 silly reify ]
+1394 silly reify mark retired [
+1394 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/repeat-element'
+1394 silly reify ]
+1395 silly reify mark retired [
+1395 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/repeat-string'
+1395 silly reify ]
+1396 silly reify mark retired [
+1396 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ret'
+1396 silly reify ]
+1397 silly reify mark retired [
+1397 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ripemd160'
+1397 silly reify ]
+1398 silly reify mark retired [
+1398 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/run-queue'
+1398 silly reify ]
+1399 silly reify mark retired [
+1399 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/safe-regex'
+1399 silly reify ]
+1400 silly reify mark retired [
+1400 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/serve-favicon'
+1400 silly reify ]
+1401 silly reify mark retired [
+1401 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/set-blocking'
+1401 silly reify ]
+1402 silly reify mark retired [
+1402 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/set-value'
+1402 silly reify ]
+1403 silly reify mark retired [
+1403 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/sha.js'
+1403 silly reify ]
+1404 silly reify mark retired [
+1404 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/shallow-clone'
+1404 silly reify ]
+1405 silly reify mark retired [
+1405 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/snapdragon'
+1405 silly reify ]
+1406 silly reify mark retired [
+1406 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/snapdragon-util'
+1406 silly reify ]
+1407 silly reify mark retired [
+1407 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/snapdragon-node'
+1407 silly reify ]
+1408 silly reify mark retired [
+1408 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/spdx-correct'
+1408 silly reify ]
+1409 silly reify mark retired [
+1409 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/space-separated-tokens'
+1409 silly reify ]
+1410 silly reify mark retired [
+1410 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/spdx-license-ids'
+1410 silly reify ]
+1411 silly reify mark retired [
+1411 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/spdx-expression-parse'
+1411 silly reify ]
+1412 silly reify mark retired [
+1412 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/split-string'
+1412 silly reify ]
+1413 silly reify mark retired [
+1413 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/state-toggle'
+1413 silly reify ]
+1414 silly reify mark retired [
+1414 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/static-extend'
+1414 silly reify ]
+1415 silly reify mark retired [
+1415 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/stream-browserify'
+1415 silly reify ]
+1416 silly reify mark retired [
+1416 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/stream-shift'
+1416 silly reify ]
+1417 silly reify mark retired [
+1417 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/stream-http'
+1417 silly reify ]
+1418 silly reify mark retired [
+1418 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/string.prototype.padend'
+1418 silly reify ]
+1419 silly reify mark retired [
+1419 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/string.prototype.padstart'
+1419 silly reify ]
+1420 silly reify mark retired [
+1420 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/style-to-object'
+1420 silly reify ]
+1421 silly reify mark retired [
+1421 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/synchronous-promise'
+1421 silly reify ]
+1422 silly reify mark retired [
+1422 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tar'
+1422 silly reify ]
+1423 silly reify mark retired [
+1423 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/telejson'
+1423 silly reify ]
+1424 silly reify mark retired [
+1424 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/through2'
+1424 silly reify ]
+1425 silly reify mark retired [
+1425 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/to-object-path'
+1425 silly reify ]
+1426 silly reify mark retired [
+1426 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/trim'
+1426 silly reify ]
+1427 silly reify mark retired [
+1427 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/trim-newlines'
+1427 silly reify ]
+1428 silly reify mark retired [
+1428 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/trim-trailing-lines'
+1428 silly reify ]
+1429 silly reify mark retired [
+1429 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/trough'
+1429 silly reify ]
+1430 silly reify mark retired [
+1430 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ts-dedent'
+1430 silly reify ]
+1431 silly reify mark retired [
+1431 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/typedarray'
+1431 silly reify ]
+1432 silly reify mark retired [
+1432 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unherit'
+1432 silly reify ]
+1433 silly reify mark retired [
+1433 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unified'
+1433 silly reify ]
+1434 silly reify mark retired [
+1434 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unique-filename'
+1434 silly reify ]
+1435 silly reify mark retired [
+1435 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/union-value'
+1435 silly reify ]
+1436 silly reify mark retired [
+1436 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unist-builder'
+1436 silly reify ]
+1437 silly reify mark retired [
+1437 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unist-util-is'
+1437 silly reify ]
+1438 silly reify mark retired [
+1438 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unist-util-position'
+1438 silly reify ]
+1439 silly reify mark retired [
+1439 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unist-util-remove-position'
+1439 silly reify ]
+1440 silly reify mark retired [
+1440 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unist-util-stringify-position'
+1440 silly reify ]
+1441 silly reify mark retired [
+1441 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unist-util-visit-parents'
+1441 silly reify ]
+1442 silly reify mark retired [
+1442 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unset-value'
+1442 silly reify ]
+1443 silly reify mark retired [
+1443 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/url'
+1443 silly reify ]
+1444 silly reify mark retired [
+1444 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/url-loader'
+1444 silly reify ]
+1445 silly reify mark retired [
+1445 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/use'
+1445 silly reify ]
+1446 silly reify mark retired [
+1446 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/util'
+1446 silly reify ]
+1447 silly reify mark retired [
+1447 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/uuid-browser'
+1447 silly reify ]
+1448 silly reify mark retired [
+1448 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/validate-npm-package-license'
+1448 silly reify ]
+1449 silly reify mark retired [
+1449 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/vfile-location'
+1449 silly reify ]
+1450 silly reify mark retired [
+1450 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/vfile-message'
+1450 silly reify ]
+1451 silly reify mark retired [
+1451 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/vm-browserify'
+1451 silly reify ]
+1452 silly reify mark retired [
+1452 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/watchpack-chokidar2'
+1452 silly reify ]
+1453 silly reify mark retired [
+1453 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/web-namespaces'
+1453 silly reify ]
+1454 silly reify mark retired [
+1454 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/webpack-hot-middleware'
+1454 silly reify ]
+1455 silly reify mark retired [
+1455 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/webpack-log'
+1455 silly reify ]
+1456 silly reify mark retired [
+1456 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/webpack-virtual-modules'
+1456 silly reify ]
+1457 silly reify mark retired [
+1457 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/wide-align'
+1457 silly reify ]
+1458 silly reify mark retired [
+1458 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/widest-line'
+1458 silly reify ]
+1459 silly reify mark retired [
+1459 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/worker-farm'
+1459 silly reify ]
+1460 silly reify mark retired [
+1460 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/worker-rpc'
+1460 silly reify ]
+1461 silly reify mark retired [
+1461 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/x-default-browser'
+1461 silly reify ]
+1462 silly reify mark retired [
+1462 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/xtend'
+1462 silly reify ]
+1463 silly reify mark retired [
+1463 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/zwitch'
+1463 silly reify ]
+1464 silly reify mark retired [
+1464 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tailwindcss/node_modules/yaml',
+1464 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tailwindcss/node_modules/.bin/yaml'
+1464 silly reify ]
+1465 silly reify moves {
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/airbnb-js-shims': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.airbnb-js-shims-DNycJ8Ib',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ajv-errors': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.ajv-errors-7vTNI7hk',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ansi-align': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.ansi-align-UKGrdqUc',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ansi-to-html': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.ansi-to-html-5XNxQo8Q',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/app-root-dir': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.app-root-dir-sq0hwwBU',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/are-we-there-yet': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.are-we-there-yet-qiYONCF1',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/arr-diff': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.arr-diff-W6DcI7uy',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/arr-flatten': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.arr-flatten-8RCe5i3t',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/aproba': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.aproba-88MHuGC3',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/arrify': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.arrify-Ud8f8OO3',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/asn1.js': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.asn1.js-Ie4C3NxN',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/assert': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.assert-uQtUjlZe',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ast-types': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.ast-types-cKroTUVB',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/atob': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.atob-YvcjVQNt',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/babel-plugin-add-react-displayname': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.babel-plugin-add-react-displayname-DpJaP6dP',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/babel-plugin-apply-mdx-type-prop': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.babel-plugin-apply-mdx-type-prop-HnZ9w8F3',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/babel-plugin-extract-import-names': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.babel-plugin-extract-import-names-jYQ1W73J',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/babel-plugin-react-docgen': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.babel-plugin-react-docgen-ooo8y6wj',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/bail': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.bail-sKZebCnB',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/base': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.base-GnIlTPvG',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/better-opn': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.better-opn-NqgfAKJ8',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/boxen': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.boxen-U9a1XrKA',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/bplist-parser': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.bplist-parser-oFv9mRxM',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/browserify-sign': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.browserify-sign-zvc17BVl',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/buffer': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.buffer-dF8M8VIb',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/c8': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.c8-fVqt6wQI',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/cacache': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.cacache-usABHReG',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/cache-base': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.cache-base-bjt1rRfH',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/camelcase-keys': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.camelcase-keys-rV5Sw9wh',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/character-entities': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.character-entities-LFt1yWvm',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/character-entities-legacy': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.character-entities-legacy-mANlk7nu',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/chownr': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.chownr-Poi9ceG1',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/class-utils': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.class-utils-0GgFQnV2',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/clean-stack': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.clean-stack-Vqdi0l36',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/cli-table3': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.cli-table3-Mqy1byEs',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/clone-deep': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.clone-deep-RkMzivyD',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/collapse-white-space': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.collapse-white-space-iXci7HgI',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/cli-boxes': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.cli-boxes-f4jgxcR8',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/comma-separated-tokens': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.comma-separated-tokens-mV45Ry2M',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/concat-stream': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.concat-stream-KoMnLbN7',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/console-browserify': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.console-browserify-jfhuLiAQ',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/copy-descriptor': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.copy-descriptor-rccgYUSb',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/copy-concurrently': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.copy-concurrently-SLgYaxmr',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/cp-file': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.cp-file-AVBtEUrF',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/cpy': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.cpy-N7fcFfSw',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/create-ecdh': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.create-ecdh-INWUqimV',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/crypto-browserify': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.crypto-browserify-C2BPIEm4',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/decamelize': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.decamelize-2XHnzJYd',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/decode-uri-component': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.decode-uri-component-NeJxaW60',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/default-browser-id': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.default-browser-id-UcQEVuGQ',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/delegates': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.delegates-6p7QR0J7',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/des.js': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.des.js-XyjBDl1t',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/detab': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.detab-dqomFJLz',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/detect-port': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.detect-port-RTOUdpzq',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/detect-package-manager': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.detect-package-manager-Q7u8ZVcK',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/diffie-hellman': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.diffie-hellman-ruRLQ81o',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/duplexify': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.duplexify-6B2177Op',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/elliptic': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.elliptic-Uf5QZ32T',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/endent': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.endent-nnWT7UaX',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/es5-shim': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.es5-shim-zyZDLiqC',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/es6-shim': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.es6-shim-5qT3reP6',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/expand-brackets': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.expand-brackets-HpLJTRMC',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/extend-shallow': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.extend-shallow-R2xH2KxK',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/extglob': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.extglob-Mhr0wL1s',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/fast-json-parse': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.fast-json-parse-3byxyFGr',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/fetch-retry': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.fetch-retry-O52h4r7B',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/file-system-cache': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.file-system-cache-zgmgCHJo',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/flush-write-stream': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.flush-write-stream-e1GJj0Cx',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/for-in': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.for-in-VEHrSrRX',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/foreground-child': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.foreground-child-ZJnTfRus',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/from2': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.from2-xDG1xZat',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/fs-minipass': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.fs-minipass-kLhVelRz',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/fs-write-stream-atomic': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.fs-write-stream-atomic-fktyPb7k',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/gauge': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.gauge-qJvQkQTF',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/get-stdin': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.get-stdin-yVMx8M9b',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/get-value': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.get-value-KuUiQ0pp',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/global': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.global-DoJtUyyv',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/handlebars': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.handlebars-Wxkpnk7n',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/has-glob': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.has-glob-Xmf9Xhu5',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/has-unicode': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.has-unicode-WXkSS0vf',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/has-value': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.has-value-RGy60jeT',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/has-values': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.has-values-WJ2nM7eo',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hash-base': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.hash-base-lnfVerL7',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hash.js': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.hash.js-NdLEKJ0H',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hast-util-from-parse5': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.hast-util-from-parse5-AIxX4iiS',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hast-util-parse-selector': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.hast-util-parse-selector-5BGqhNt7',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hast-util-raw': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.hast-util-raw-3SmXzwKi',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hast-util-to-parse5': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.hast-util-to-parse5-wNir6YeY',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hastscript': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.hastscript-qyApga3y',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/hmac-drbg': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.hmac-drbg-yh3rfvlb',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/html-tags': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.html-tags-KTaNvN2u',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/html-void-elements': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.html-void-elements-aqXbDH3i',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/infer-owner': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.infer-owner-ufbLdONB',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/interpret': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.interpret-k5yvr9Ag',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-extendable': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.is-extendable-banDV5d6',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-function': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.is-function-fav4BLPL',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-decimal': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.is-decimal-Am2yEU6P',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-hexadecimal': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.is-hexadecimal-6VwyHsBA',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-plain-object': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.is-plain-object-QymILDl3',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-whitespace-character': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.is-whitespace-character-Jn9f4SDH',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-windows': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.is-windows-0tOg6GZ2',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/is-word-character': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.is-word-character-xeOrkOzQ',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/isomorphic-unfetch': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.isomorphic-unfetch-uoWKbWlo',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/iterate-value': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.iterate-value-jkMUwzIg',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/js-string-escape': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.js-string-escape-njzq9VKF',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/json-parse-better-errors': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.json-parse-better-errors-jkJn48wi',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/lazy-universal-dotenv': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.lazy-universal-dotenv-0YRfeYCk',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/junk': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.junk-BYejE7HA',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/load-json-file': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.load-json-file-MtCJEBjL',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/map-obj': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.map-obj-5r4SMFAV',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/map-visit': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.map-visit-57Hp41US',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/markdown-escapes': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.markdown-escapes-3RgimGPO',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/md5.js': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.md5.js-a54Xl8AH',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/mdast-squeeze-paragraphs': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.mdast-squeeze-paragraphs-G099tlil',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/mdast-util-to-hast': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.mdast-util-to-hast-V5Q5Cogc',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/mdurl': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.mdurl-m5KqHVOB',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/memoizerific': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.memoizerific-DZliZw35',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/memory-fs': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.memory-fs-1zCQq4EU',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/meow': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.meow-kquYor1F',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/miller-rabin': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.miller-rabin-lX92BLsG',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/min-document': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.min-document-jDzDJ8eP',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/minipass': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.minipass-wMxUZeA5',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/minipass-flush': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.minipass-flush-TsTbupgw',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/minipass-pipeline': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.minipass-pipeline-c4u3AC6I',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/minizlib': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.minizlib-JTCc4IOK',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/move-concurrently': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.move-concurrently-hmvO5gCG',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/nan': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.nan-jNIHAXWr',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/nested-error-stacks': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.nested-error-stacks-Ow4dEwnW',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/node-fetch': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.node-fetch-Ucg5r0pv',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/node-libs-browser': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.node-libs-browser-gvgeFTKH',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/normalize-package-data': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.normalize-package-data-sUt3yQve',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/normalize-range': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.normalize-range-pIMROR5q',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/npmlog': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.npmlog-5ar4TBDb',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/num2fraction': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.num2fraction-55vNMd0t',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/object-copy': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.object-copy-GkBSwB4w',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/object-visit': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.object-visit-K0Hawt5E',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/object.pick': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.object.pick-c7MBP8su',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/objectorarray': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.objectorarray-i4Huf6Iy',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/os-browserify': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.os-browserify-IOzEZiOB',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/os-homedir': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.os-homedir-keZjixiL',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/p-all': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.p-all-wVEpEMEz',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/p-event': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.p-event-DJsrXIOn',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/p-filter': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.p-filter-sQQJ9m6w',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/p-map': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.p-map-aP9lxzfY',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/p-timeout': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.p-timeout-nA8k5ORf',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/pako': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.pako-7GO6WZhx',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/parallel-transform': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.parallel-transform-I6X08vLw',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/pascalcase': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.pascalcase-jFsMZxdA',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/posix-character-classes': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.posix-character-classes-mUr2NbHz',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/polished': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.polished-y9aJmnLP',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/pretty-hrtime': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.pretty-hrtime-9BMzcIdz',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/process': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.process-qq0A5uJN',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/promise-inflight': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.promise-inflight-rtP61lTe',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/promise.allsettled': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.promise.allsettled-oMFU3eOn',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/promise.prototype.finally': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.promise.prototype.finally-oaIkY4BO',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/property-information': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.property-information-p4kOJAUN',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/public-encrypt': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.public-encrypt-fi1Z43cB',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/pumpify': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.pumpify-e285NQdh',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/querystring-es3': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.querystring-es3-wU75SOGT',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ramda': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.ramda-UAHEp5aG',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/raw-loader': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.raw-loader-fUdmrDNI',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/react-docgen': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.react-docgen-jt9jhs8u',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/react-docgen-typescript': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.react-docgen-typescript-DYt1kYjt',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/react-element-to-jsx-string': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.react-element-to-jsx-string-84ki89mU',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/react-inspector': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.react-inspector-OfT5aEaF',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/read-pkg': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.read-pkg-fN4z56tg',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/read-pkg-up': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.read-pkg-up-UWKZQzAW',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/regex-not': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.regex-not-wZxsS4XS',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/remark-mdx': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.remark-mdx-ORu1eqpX',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/remark-parse': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.remark-parse-q9fGJxpC',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/remark-squeeze-paragraphs': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.remark-squeeze-paragraphs-bIBGIqgX',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/repeat-element': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.repeat-element-36TWRdKy',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/repeat-string': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.repeat-string-dOhZMcVV',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ret': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.ret-LMlfubXo',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ripemd160': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.ripemd160-q4OKjTMm',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/run-queue': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.run-queue-scyR5CPD',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/safe-regex': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.safe-regex-ev5db7py',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/serve-favicon': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.serve-favicon-STVlrwOw',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/set-blocking': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.set-blocking-zp8ewewL',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/set-value': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.set-value-6O6LW3oQ',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/sha.js': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.sha.js-nfHUNQMB',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/shallow-clone': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.shallow-clone-zqv32ngV',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/snapdragon': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.snapdragon-Ql1PYCsf',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/snapdragon-util': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.snapdragon-util-XluqzEPv',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/snapdragon-node': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.snapdragon-node-i8ehgC6o',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/spdx-correct': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.spdx-correct-2AbbVvUI',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/space-separated-tokens': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.space-separated-tokens-1uYOF8Jz',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/spdx-license-ids': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.spdx-license-ids-3xBTY3QY',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/spdx-expression-parse': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.spdx-expression-parse-4tZxPi4A',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/split-string': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.split-string-htNkSzrx',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/state-toggle': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.state-toggle-S09QV7sV',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/static-extend': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.static-extend-tBxW3ze0',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/stream-browserify': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.stream-browserify-dSyyPhg3',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/stream-shift': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.stream-shift-fWFPKPHB',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/stream-http': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.stream-http-aKvgKxPh',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/string.prototype.padend': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.string.prototype.padend-tqw52ltr',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/string.prototype.padstart': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.string.prototype.padstart-RMFmnCRe',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/style-to-object': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.style-to-object-Xwl9RPMI',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/synchronous-promise': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.synchronous-promise-PLRXI1lc',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tar': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.tar-c9hTFx30',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/telejson': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.telejson-3mxrFUAc',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/through2': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.through2-BNkbxjKl',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/to-object-path': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.to-object-path-uhKwCVLb',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/trim': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.trim-lrMzFp3O',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/trim-newlines': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.trim-newlines-ILevp7HP',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/trim-trailing-lines': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.trim-trailing-lines-2SBS5jgF',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/trough': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.trough-0wiuK7ID',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/ts-dedent': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.ts-dedent-zkHQFsK6',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/typedarray': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.typedarray-ZwtKEOBK',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unherit': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.unherit-DhdF5qZq',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unified': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.unified-cXI0mtoB',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unique-filename': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.unique-filename-lyIHB1Bq',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/union-value': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.union-value-q9da7W1Z',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unist-builder': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.unist-builder-Cpot4tH8',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unist-util-is': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.unist-util-is-miwKgTWo',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unist-util-position': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.unist-util-position-eMCaovQB',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unist-util-remove-position': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.unist-util-remove-position-pAroluAw',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unist-util-stringify-position': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.unist-util-stringify-position-ko9eefvK',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unist-util-visit-parents': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.unist-util-visit-parents-IFgEoPAo',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/unset-value': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.unset-value-SZR7fWe2',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/url': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.url-Y63bZTHm',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/url-loader': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.url-loader-uOBu07xt',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/use': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.use-v8LbHnl0',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/util': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.util-dTY1A303',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/uuid-browser': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.uuid-browser-SBSJgC6W',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/validate-npm-package-license': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.validate-npm-package-license-txG3n8N7',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/vfile-location': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.vfile-location-TSgxPgs8',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/vfile-message': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.vfile-message-7v1LYwel',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/vm-browserify': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.vm-browserify-ztW9ca6N',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/watchpack-chokidar2': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.watchpack-chokidar2-q25H4B3O',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/web-namespaces': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.web-namespaces-vjEPw4ty',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/webpack-hot-middleware': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.webpack-hot-middleware-U5oKOq0c',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/webpack-log': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.webpack-log-qst8hrBA',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/webpack-virtual-modules': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.webpack-virtual-modules-6zbtga8K',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/wide-align': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.wide-align-9UCFXLpT',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/widest-line': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.widest-line-IR6WSviV',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/worker-farm': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.worker-farm-l4KnrCCj',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/worker-rpc': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.worker-rpc-XLfHFEiX',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/x-default-browser': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.x-default-browser-eCbaO04g',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/xtend': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.xtend-NJLANCae',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/zwitch': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/.zwitch-Pxc49XTU',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tailwindcss/node_modules/yaml': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tailwindcss/node_modules/.yaml-yYdXx6zh',
+1465 silly reify   '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tailwindcss/node_modules/.bin/yaml': '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tailwindcss/node_modules/.bin/.yaml-YL17Zc01'
+1465 silly reify }
+1466 timing reify:rollback:retireShallow Completed in 15ms
+1467 timing command:install Completed in 38518ms
+1468 verbose stack Error: ENOTEMPTY: directory not empty, rename '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tailwindcss/node_modules/yaml' -> '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tailwindcss/node_modules/.yaml-yYdXx6zh'
+1469 verbose cwd /Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline
+1470 verbose Darwin 25.3.0
+1471 verbose argv "/opt/homebrew/Cellar/node/17.9.0/bin/node" "/opt/homebrew/bin/npm" "install" "-D" "@storybook/react-webpack5@7.6.20" "@storybook/addon-essentials@7.6.20" "@storybook/addon-links@7.6.20" "@storybook/addon-interactions@7.6.20" "--legacy-peer-deps"
+1472 verbose node v17.9.0
+1473 verbose npm  v8.5.5
+1474 error code ENOTEMPTY
+1475 error syscall rename
+1476 error path /Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tailwindcss/node_modules/yaml
+1477 error dest /Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tailwindcss/node_modules/.yaml-yYdXx6zh
+1478 error errno -66
+1479 error ENOTEMPTY: directory not empty, rename '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tailwindcss/node_modules/yaml' -> '/Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/node_modules/tailwindcss/node_modules/.yaml-yYdXx6zh'
+1480 verbose exit -66
+1481 timing npm Completed in 38630ms
+1482 verbose unfinished npm timer reify 1772693779764
+1483 verbose unfinished npm timer reify:retireShallow 1772693818242
+1484 verbose code -66
+1485 error A complete log of this run can be found in:
+1485 error     /Users/marfavasilevnainbox.ru/Desktop/не трогать/maxline/.npm-cache/_logs/2026-03-05T06_56_19_650Z-debug-0.log

@@ -12,6 +12,7 @@ body,
 
 body {
   margin: 0 !important;
+  overflow: hidden;
   font-family: "MTS Sans", "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
